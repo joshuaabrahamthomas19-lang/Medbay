@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Medbay</string>
+    <string name="title_activity_main">Medbay</string>
+    <string name="package_name">com.medbay.app</string>
+    <string name="custom_url_scheme">com.medbay.app</string>
+</resources>

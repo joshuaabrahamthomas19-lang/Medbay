@@ -1,0 +1,1515 @@
+source_token,token_type,normalized_token,resolved_name,in_medbay_vocab
+DB00005,drugbank_id,db00005,etanercept,yes
+DB00006,drugbank_id,db00006,bivalirudin,yes
+DB00007,drugbank_id,db00007,leuprolide,yes
+DB00008,drugbank_id,db00008,peginterferon alfa-2a,yes
+DB00009,drugbank_id,db00009,alteplase,yes
+DB00012,drugbank_id,db00012,darbepoetin alfa,yes
+DB00013,drugbank_id,db00013,urokinase,yes
+DB00014,drugbank_id,db00014,goserelin,yes
+DB00015,drugbank_id,db00015,reteplase,yes
+DB00016,drugbank_id,db00016,erythropoietin,yes
+DB00017,drugbank_id,db00017,salmon calcitonin,yes
+DB00018,drugbank_id,db00018,interferon alfa-n3,yes
+DB00019,drugbank_id,db00019,pegfilgrastim,yes
+DB00020,drugbank_id,db00020,sargramostim,yes
+DB00021,drugbank_id,db00021,,no
+DB00022,drugbank_id,db00022,peginterferon alfa-2b,yes
+DB00023,drugbank_id,db00023,asparaginase escherichia coli,yes
+DB00026,drugbank_id,db00026,anakinra,yes
+DB00028,drugbank_id,db00028,human immunoglobulin g,yes
+DB00029,drugbank_id,db00029,anistreplase,yes
+DB00030,drugbank_id,db00030,insulin human,yes
+DB00031,drugbank_id,db00031,tenecteplase,yes
+DB00033,drugbank_id,db00033,interferon gamma-1b,yes
+DB00035,drugbank_id,db00035,desmopressin,yes
+DB00036,drugbank_id,db00036,coagulation factor viia recombinant human,yes
+DB00039,drugbank_id,db00039,palifermin,yes
+DB00040,drugbank_id,db00040,glucagon,yes
+DB00041,drugbank_id,db00041,aldesleukin,yes
+DB00042,drugbank_id,db00042,botulinum toxin type b,yes
+DB00043,drugbank_id,db00043,omalizumab,yes
+DB00046,drugbank_id,db00046,insulin lispro,yes
+DB00047,drugbank_id,db00047,insulin glargine,yes
+DB00048,drugbank_id,db00048,collagenase clostridium histolyticum,yes
+DB00050,drugbank_id,db00050,cetrorelix,no
+DB00051,drugbank_id,db00051,adalimumab,yes
+DB00052,drugbank_id,db00052,somatotropin,yes
+DB00054,drugbank_id,db00054,abciximab,yes
+DB00056,drugbank_id,db00056,gemtuzumab ozogamicin,yes
+DB00059,drugbank_id,db00059,pegaspargase,yes
+DB00060,drugbank_id,db00060,interferon beta-1a,yes
+DB00061,drugbank_id,db00061,pegademase,yes
+DB00063,drugbank_id,db00063,eptifibatide,yes
+DB00065,drugbank_id,db00065,infliximab,yes
+DB00068,drugbank_id,db00068,interferon beta-1b,yes
+DB00069,drugbank_id,db00069,interferon alfacon-1,yes
+DB00070,drugbank_id,db00070,hyaluronidase,yes
+DB00072,drugbank_id,db00072,trastuzumab,yes
+DB00073,drugbank_id,db00073,rituximab,yes
+DB00074,drugbank_id,db00074,basiliximab,yes
+DB00078,drugbank_id,db00078,ibritumomab tiuxetan,no
+DB00080,drugbank_id,db00080,daptomycin,yes
+DB00081,drugbank_id,db00081,tositumomab,yes
+DB00082,drugbank_id,db00082,pegvisomant,yes
+DB00083,drugbank_id,db00083,botulinum toxin type a,yes
+DB00085,drugbank_id,db00085,pancrelipase,yes
+DB00086,drugbank_id,db00086,streptokinase,yes
+DB00087,drugbank_id,db00087,alemtuzumab,yes
+DB00089,drugbank_id,db00089,capromab pendetide,yes
+DB00091,drugbank_id,db00091,cyclosporine,yes
+DB00098,drugbank_id,db00098,antithymocyte immunoglobulin,yes
+DB00099,drugbank_id,db00099,filgrastim,yes
+DB00100,drugbank_id,db00100,coagulation factor ix,no
+DB00103,drugbank_id,db00103,agalsidase beta,yes
+DB00104,drugbank_id,db00104,octreotide,yes
+DB00105,drugbank_id,db00105,interferon alfa-2b,yes
+DB00107,drugbank_id,db00107,oxytocin,yes
+DB00108,drugbank_id,db00108,natalizumab,yes
+DB00109,drugbank_id,db00109,enfuvirtide,yes
+DB00110,drugbank_id,db00110,palivizumab,no
+DB00112,drugbank_id,db00112,bevacizumab,yes
+DB00115,drugbank_id,db00115,cyanocobalamin,no
+DB00120,drugbank_id,db00120,phenylalanine,no
+DB00121,drugbank_id,db00121,biotin,no
+DB00122,drugbank_id,db00122,choline,no
+DB00126,drugbank_id,db00126,ascorbic acid,yes
+DB00130,drugbank_id,db00130,l-glutamine,no
+DB00136,drugbank_id,db00136,calcitriol,yes
+DB00140,drugbank_id,db00140,riboflavin,no
+DB00146,drugbank_id,db00146,calcifediol,yes
+DB00150,drugbank_id,db00150,tryptophan,yes
+DB00153,drugbank_id,db00153,ergocalciferol,yes
+DB00158,drugbank_id,db00158,folic acid,yes
+DB00159,drugbank_id,db00159,icosapent,yes
+DB00162,drugbank_id,db00162,vitamin a,yes
+DB00163,drugbank_id,db00163,vitamin e,no
+DB00165,drugbank_id,db00165,pyridoxine,yes
+DB00166,drugbank_id,db00166,lipoic acid,yes
+DB00169,drugbank_id,db00169,cholecalciferol,yes
+DB00170,drugbank_id,db00170,menadione,no
+DB00173,drugbank_id,db00173,adenine,no
+DB00175,drugbank_id,db00175,pravastatin,yes
+DB00176,drugbank_id,db00176,fluvoxamine,yes
+DB00177,drugbank_id,db00177,valsartan,yes
+DB00178,drugbank_id,db00178,ramipril,yes
+DB00180,drugbank_id,db00180,flunisolide,yes
+DB00181,drugbank_id,db00181,baclofen,yes
+DB00182,drugbank_id,db00182,amphetamine,yes
+DB00184,drugbank_id,db00184,nicotine,yes
+DB00185,drugbank_id,db00185,cevimeline,yes
+DB00186,drugbank_id,db00186,lorazepam,yes
+DB00187,drugbank_id,db00187,esmolol,yes
+DB00188,drugbank_id,db00188,bortezomib,yes
+DB00190,drugbank_id,db00190,carbidopa,no
+DB00191,drugbank_id,db00191,phentermine,yes
+DB00193,drugbank_id,db00193,tramadol,yes
+DB00195,drugbank_id,db00195,betaxolol,yes
+DB00196,drugbank_id,db00196,fluconazole,yes
+DB00197,drugbank_id,db00197,troglitazone,yes
+DB00198,drugbank_id,db00198,oseltamivir,yes
+DB00199,drugbank_id,db00199,erythromycin,yes
+DB00200,drugbank_id,db00200,hydroxocobalamin,yes
+DB00201,drugbank_id,db00201,caffeine,yes
+DB00202,drugbank_id,db00202,succinylcholine,yes
+DB00203,drugbank_id,db00203,sildenafil,yes
+DB00204,drugbank_id,db00204,dofetilide,yes
+DB00205,drugbank_id,db00205,pyrimethamine,yes
+DB00206,drugbank_id,db00206,reserpine,yes
+DB00207,drugbank_id,db00207,azithromycin,yes
+DB00208,drugbank_id,db00208,ticlopidine,yes
+DB00209,drugbank_id,db00209,trospium,yes
+DB00210,drugbank_id,db00210,adapalene,yes
+DB00211,drugbank_id,db00211,midodrine,yes
+DB00213,drugbank_id,db00213,pantoprazole,yes
+DB00214,drugbank_id,db00214,torasemide,yes
+DB00215,drugbank_id,db00215,citalopram,yes
+DB00216,drugbank_id,db00216,eletriptan,yes
+DB00218,drugbank_id,db00218,moxifloxacin,yes
+DB00220,drugbank_id,db00220,nelfinavir,yes
+DB00222,drugbank_id,db00222,glimepiride,yes
+DB00223,drugbank_id,db00223,diflorasone,yes
+DB00224,drugbank_id,db00224,indinavir,yes
+DB00227,drugbank_id,db00227,lovastatin,yes
+DB00229,drugbank_id,db00229,cefotiam,no
+DB00230,drugbank_id,db00230,pregabalin,yes
+DB00231,drugbank_id,db00231,temazepam,yes
+DB00232,drugbank_id,db00232,methyclothiazide,no
+DB00233,drugbank_id,db00233,aminosalicylic acid,yes
+DB00234,drugbank_id,db00234,reboxetine,no
+DB00235,drugbank_id,db00235,milrinone,yes
+DB00237,drugbank_id,db00237,butabarbital,yes
+DB00238,drugbank_id,db00238,nevirapine,yes
+DB00240,drugbank_id,db00240,alclometasone,yes
+DB00241,drugbank_id,db00241,butalbital,yes
+DB00242,drugbank_id,db00242,cladribine,yes
+DB00243,drugbank_id,db00243,ranolazine,yes
+DB00244,drugbank_id,db00244,mesalazine,yes
+DB00245,drugbank_id,db00245,benzatropine,yes
+DB00246,drugbank_id,db00246,ziprasidone,yes
+DB00248,drugbank_id,db00248,cabergoline,yes
+DB00250,drugbank_id,db00250,dapsone,yes
+DB00251,drugbank_id,db00251,terconazole,no
+DB00252,drugbank_id,db00252,phenytoin,yes
+DB00254,drugbank_id,db00254,doxycycline,yes
+DB00255,drugbank_id,db00255,diethylstilbestrol,yes
+DB00257,drugbank_id,db00257,clotrimazole,yes
+DB00258,drugbank_id,db00258,calcium acetate,yes
+DB00259,drugbank_id,db00259,sulfanilamide,no
+DB00260,drugbank_id,db00260,cycloserine,yes
+DB00261,drugbank_id,db00261,anagrelide,yes
+DB00262,drugbank_id,db00262,carmustine,yes
+DB00263,drugbank_id,db00263,sulfisoxazole,yes
+DB00264,drugbank_id,db00264,metoprolol,yes
+DB00266,drugbank_id,db00266,dicoumarol,yes
+DB00267,drugbank_id,db00267,cefmenoxime,no
+DB00268,drugbank_id,db00268,ropinirole,yes
+DB00269,drugbank_id,db00269,chlorotrianisene,no
+DB00270,drugbank_id,db00270,isradipine,yes
+DB00271,drugbank_id,db00271,diatrizoate,yes
+DB00273,drugbank_id,db00273,topiramate,yes
+DB00274,drugbank_id,db00274,cefmetazole,yes
+DB00275,drugbank_id,db00275,olmesartan,yes
+DB00276,drugbank_id,db00276,amsacrine,no
+DB00277,drugbank_id,db00277,theophylline,yes
+DB00278,drugbank_id,db00278,argatroban,yes
+DB00279,drugbank_id,db00279,liothyronine,yes
+DB00280,drugbank_id,db00280,disopyramide,yes
+DB00281,drugbank_id,db00281,lidocaine,yes
+DB00282,drugbank_id,db00282,pamidronic acid,yes
+DB00283,drugbank_id,db00283,clemastine,yes
+DB00284,drugbank_id,db00284,acarbose,yes
+DB00285,drugbank_id,db00285,venlafaxine,yes
+DB00287,drugbank_id,db00287,travoprost,yes
+DB00288,drugbank_id,db00288,amcinonide,yes
+DB00289,drugbank_id,db00289,atomoxetine,yes
+DB00290,drugbank_id,db00290,bleomycin,yes
+DB00291,drugbank_id,db00291,chlorambucil,yes
+DB00293,drugbank_id,db00293,raltitrexed,no
+DB00294,drugbank_id,db00294,etonogestrel,yes
+DB00295,drugbank_id,db00295,morphine,yes
+DB00296,drugbank_id,db00296,ropivacaine,yes
+DB00297,drugbank_id,db00297,bupivacaine,yes
+DB00300,drugbank_id,db00300,tenofovir disoproxil,no
+DB00301,drugbank_id,db00301,flucloxacillin,no
+DB00302,drugbank_id,db00302,tranexamic acid,yes
+DB00303,drugbank_id,db00303,ertapenem,yes
+DB00304,drugbank_id,db00304,desogestrel,yes
+DB00305,drugbank_id,db00305,mitomycin,yes
+DB00307,drugbank_id,db00307,bexarotene,yes
+DB00308,drugbank_id,db00308,ibutilide,yes
+DB00309,drugbank_id,db00309,vindesine,no
+DB00310,drugbank_id,db00310,chlorthalidone,yes
+DB00311,drugbank_id,db00311,ethoxzolamide,no
+DB00312,drugbank_id,db00312,pentobarbital,yes
+DB00313,drugbank_id,db00313,valproic acid,yes
+DB00314,drugbank_id,db00314,capreomycin,yes
+DB00315,drugbank_id,db00315,zolmitriptan,yes
+DB00316,drugbank_id,db00316,acetaminophen,yes
+DB00317,drugbank_id,db00317,gefitinib,yes
+DB00318,drugbank_id,db00318,codeine,yes
+DB00319,drugbank_id,db00319,piperacillin,yes
+DB00320,drugbank_id,db00320,dihydroergotamine,yes
+DB00321,drugbank_id,db00321,amitriptyline,yes
+DB00322,drugbank_id,db00322,floxuridine,yes
+DB00323,drugbank_id,db00323,tolcapone,yes
+DB00324,drugbank_id,db00324,fluorometholone,yes
+DB00325,drugbank_id,db00325,nitroprusside,yes
+DB00327,drugbank_id,db00327,hydromorphone,yes
+DB00328,drugbank_id,db00328,indomethacin,yes
+DB00330,drugbank_id,db00330,ethambutol,yes
+DB00331,drugbank_id,db00331,metformin,yes
+DB00332,drugbank_id,db00332,ipratropium,yes
+DB00333,drugbank_id,db00333,methadone,yes
+DB00334,drugbank_id,db00334,olanzapine,yes
+DB00335,drugbank_id,db00335,atenolol,yes
+DB00337,drugbank_id,db00337,pimecrolimus,yes
+DB00338,drugbank_id,db00338,omeprazole,yes
+DB00339,drugbank_id,db00339,pyrazinamide,yes
+DB00341,drugbank_id,db00341,cetirizine,yes
+DB00342,drugbank_id,db00342,terfenadine,yes
+DB00343,drugbank_id,db00343,diltiazem,yes
+DB00344,drugbank_id,db00344,protriptyline,yes
+DB00345,drugbank_id,db00345,aminohippuric acid,no
+DB00346,drugbank_id,db00346,alfuzosin,yes
+DB00347,drugbank_id,db00347,trimethadione,yes
+DB00349,drugbank_id,db00349,clobazam,yes
+DB00350,drugbank_id,db00350,minoxidil,yes
+DB00351,drugbank_id,db00351,megestrol acetate,yes
+DB00352,drugbank_id,db00352,tioguanine,yes
+DB00353,drugbank_id,db00353,methylergometrine,yes
+DB00355,drugbank_id,db00355,aztreonam,yes
+DB00356,drugbank_id,db00356,chlorzoxazone,yes
+DB00357,drugbank_id,db00357,aminoglutethimide,yes
+DB00358,drugbank_id,db00358,mefloquine,yes
+DB00359,drugbank_id,db00359,sulfadiazine,yes
+DB00360,drugbank_id,db00360,sapropterin,yes
+DB00361,drugbank_id,db00361,vinorelbine,yes
+DB00363,drugbank_id,db00363,clozapine,yes
+DB00364,drugbank_id,db00364,sucralfate,yes
+DB00366,drugbank_id,db00366,doxylamine,yes
+DB00367,drugbank_id,db00367,levonorgestrel,yes
+DB00368,drugbank_id,db00368,norepinephrine,yes
+DB00369,drugbank_id,db00369,cidofovir,yes
+DB00370,drugbank_id,db00370,mirtazapine,yes
+DB00371,drugbank_id,db00371,meprobamate,yes
+DB00373,drugbank_id,db00373,timolol,yes
+DB00374,drugbank_id,db00374,treprostinil,yes
+DB00375,drugbank_id,db00375,colestipol,yes
+DB00376,drugbank_id,db00376,trihexyphenidyl,yes
+DB00377,drugbank_id,db00377,palonosetron,yes
+DB00378,drugbank_id,db00378,dydrogesterone,no
+DB00379,drugbank_id,db00379,mexiletine,yes
+DB00380,drugbank_id,db00380,dexrazoxane,yes
+DB00381,drugbank_id,db00381,amlodipine,yes
+DB00382,drugbank_id,db00382,tacrine,yes
+DB00384,drugbank_id,db00384,triamterene,yes
+DB00387,drugbank_id,db00387,procyclidine,yes
+DB00388,drugbank_id,db00388,phenylephrine,yes
+DB00389,drugbank_id,db00389,carbimazole,no
+DB00390,drugbank_id,db00390,digoxin,yes
+DB00391,drugbank_id,db00391,sulpiride,no
+DB00392,drugbank_id,db00392,profenamine,no
+DB00393,drugbank_id,db00393,nimodipine,yes
+DB00394,drugbank_id,db00394,beclomethasone dipropionate,yes
+DB00395,drugbank_id,db00395,carisoprodol,yes
+DB00396,drugbank_id,db00396,progesterone,yes
+DB00397,drugbank_id,db00397,phenylpropanolamine,yes
+DB00398,drugbank_id,db00398,sorafenib,yes
+DB00399,drugbank_id,db00399,zoledronic acid,yes
+DB00400,drugbank_id,db00400,griseofulvin,yes
+DB00401,drugbank_id,db00401,nisoldipine,yes
+DB00402,drugbank_id,db00402,eszopiclone,yes
+DB00404,drugbank_id,db00404,alprazolam,yes
+DB00405,drugbank_id,db00405,dexbrompheniramine,yes
+DB00406,drugbank_id,db00406,gentian violet cation,no
+DB00407,drugbank_id,db00407,ardeparin,yes
+DB00408,drugbank_id,db00408,loxapine,yes
+DB00409,drugbank_id,db00409,remoxipride,no
+DB00410,drugbank_id,db00410,mupirocin,yes
+DB00411,drugbank_id,db00411,carbamoylcholine,yes
+DB00412,drugbank_id,db00412,rosiglitazone,yes
+DB00413,drugbank_id,db00413,pramipexole,yes
+DB00414,drugbank_id,db00414,acetohexamide,yes
+DB00415,drugbank_id,db00415,ampicillin,yes
+DB00417,drugbank_id,db00417,phenoxymethylpenicillin,yes
+DB00418,drugbank_id,db00418,secobarbital,yes
+DB00420,drugbank_id,db00420,promazine,yes
+DB00421,drugbank_id,db00421,spironolactone,yes
+DB00422,drugbank_id,db00422,methylphenidate,yes
+DB00423,drugbank_id,db00423,methocarbamol,yes
+DB00424,drugbank_id,db00424,hyoscyamine,yes
+DB00425,drugbank_id,db00425,zolpidem,yes
+DB00427,drugbank_id,db00427,triprolidine,yes
+DB00428,drugbank_id,db00428,streptozocin,yes
+DB00429,drugbank_id,db00429,carboprost tromethamine,no
+DB00430,drugbank_id,db00430,cefpiramide,no
+DB00433,drugbank_id,db00433,prochlorperazine,yes
+DB00434,drugbank_id,db00434,cyproheptadine,yes
+DB00435,drugbank_id,db00435,nitric oxide,yes
+DB00436,drugbank_id,db00436,bendroflumethiazide,yes
+DB00437,drugbank_id,db00437,allopurinol,yes
+DB00438,drugbank_id,db00438,ceftazidime,yes
+DB00440,drugbank_id,db00440,trimethoprim,yes
+DB00441,drugbank_id,db00441,gemcitabine,yes
+DB00442,drugbank_id,db00442,entecavir,yes
+DB00443,drugbank_id,db00443,betamethasone,yes
+DB00444,drugbank_id,db00444,teniposide,yes
+DB00445,drugbank_id,db00445,epirubicin,yes
+DB00446,drugbank_id,db00446,chloramphenicol,yes
+DB00448,drugbank_id,db00448,lansoprazole,yes
+DB00449,drugbank_id,db00449,dipivefrin,yes
+DB00450,drugbank_id,db00450,droperidol,yes
+DB00451,drugbank_id,db00451,levothyroxine,yes
+DB00452,drugbank_id,db00452,framycetin,no
+DB00454,drugbank_id,db00454,meperidine,yes
+DB00455,drugbank_id,db00455,loratadine,yes
+DB00456,drugbank_id,db00456,cefalotin,yes
+DB00457,drugbank_id,db00457,prazosin,yes
+DB00458,drugbank_id,db00458,imipramine,yes
+DB00459,drugbank_id,db00459,acitretin,yes
+DB00460,drugbank_id,db00460,verteporfin,yes
+DB00461,drugbank_id,db00461,nabumetone,yes
+DB00465,drugbank_id,db00465,ketorolac,yes
+DB00468,drugbank_id,db00468,quinine,yes
+DB00470,drugbank_id,db00470,dronabinol,yes
+DB00471,drugbank_id,db00471,montelukast,yes
+DB00472,drugbank_id,db00472,fluoxetine,yes
+DB00474,drugbank_id,db00474,methohexital,yes
+DB00475,drugbank_id,db00475,chlordiazepoxide,yes
+DB00476,drugbank_id,db00476,duloxetine,yes
+DB00477,drugbank_id,db00477,chlorpromazine,yes
+DB00478,drugbank_id,db00478,rimantadine,yes
+DB00479,drugbank_id,db00479,amikacin,yes
+DB00480,drugbank_id,db00480,lenalidomide,yes
+DB00481,drugbank_id,db00481,raloxifene,yes
+DB00482,drugbank_id,db00482,celecoxib,yes
+DB00484,drugbank_id,db00484,brimonidine,yes
+DB00485,drugbank_id,db00485,dicloxacillin,yes
+DB00486,drugbank_id,db00486,nabilone,yes
+DB00488,drugbank_id,db00488,altretamine,yes
+DB00489,drugbank_id,db00489,sotalol,yes
+DB00490,drugbank_id,db00490,buspirone,yes
+DB00491,drugbank_id,db00491,miglitol,yes
+DB00492,drugbank_id,db00492,fosinopril,yes
+DB00493,drugbank_id,db00493,cefotaxime,yes
+DB00494,drugbank_id,db00494,entacapone,yes
+DB00495,drugbank_id,db00495,zidovudine,yes
+DB00496,drugbank_id,db00496,darifenacin,yes
+DB00497,drugbank_id,db00497,oxycodone,yes
+DB00498,drugbank_id,db00498,phenindione,no
+DB00499,drugbank_id,db00499,flutamide,yes
+DB00500,drugbank_id,db00500,tolmetin,yes
+DB00501,drugbank_id,db00501,cimetidine,yes
+DB00502,drugbank_id,db00502,haloperidol,yes
+DB00503,drugbank_id,db00503,ritonavir,yes
+DB00508,drugbank_id,db00508,triflupromazine,yes
+DB00512,drugbank_id,db00512,vancomycin,yes
+DB00513,drugbank_id,db00513,aminocaproic acid,yes
+DB00514,drugbank_id,db00514,dextromethorphan,yes
+DB00515,drugbank_id,db00515,cisplatin,yes
+DB00518,drugbank_id,db00518,albendazole,yes
+DB00519,drugbank_id,db00519,trandolapril,yes
+DB00520,drugbank_id,db00520,caspofungin,yes
+DB00521,drugbank_id,db00521,carteolol,yes
+DB00523,drugbank_id,db00523,alitretinoin,yes
+DB00524,drugbank_id,db00524,metolazone,yes
+DB00526,drugbank_id,db00526,oxaliplatin,yes
+DB00528,drugbank_id,db00528,lercanidipine,no
+DB00529,drugbank_id,db00529,foscarnet,yes
+DB00530,drugbank_id,db00530,erlotinib,yes
+DB00531,drugbank_id,db00531,cyclophosphamide,yes
+DB00532,drugbank_id,db00532,mephenytoin,yes
+DB00535,drugbank_id,db00535,cefdinir,yes
+DB00536,drugbank_id,db00536,guanidine,no
+DB00537,drugbank_id,db00537,ciprofloxacin,yes
+DB00539,drugbank_id,db00539,toremifene,yes
+DB00540,drugbank_id,db00540,nortriptyline,yes
+DB00541,drugbank_id,db00541,vincristine,yes
+DB00542,drugbank_id,db00542,benazepril,yes
+DB00543,drugbank_id,db00543,amoxapine,yes
+DB00544,drugbank_id,db00544,fluorouracil,yes
+DB00545,drugbank_id,db00545,pyridostigmine,yes
+DB00547,drugbank_id,db00547,desoximetasone,yes
+DB00549,drugbank_id,db00549,zafirlukast,yes
+DB00550,drugbank_id,db00550,propylthiouracil,yes
+DB00551,drugbank_id,db00551,acetohydroxamic acid,yes
+DB00552,drugbank_id,db00552,pentostatin,yes
+DB00553,drugbank_id,db00553,methoxsalen,yes
+DB00554,drugbank_id,db00554,piroxicam,yes
+DB00555,drugbank_id,db00555,lamotrigine,yes
+DB00556,drugbank_id,db00556,perflutren,yes
+DB00557,drugbank_id,db00557,hydroxyzine,yes
+DB00559,drugbank_id,db00559,bosentan,yes
+DB00560,drugbank_id,db00560,tigecycline,yes
+DB00561,drugbank_id,db00561,doxapram,yes
+DB00563,drugbank_id,db00563,methotrexate,yes
+DB00564,drugbank_id,db00564,carbamazepine,yes
+DB00565,drugbank_id,db00565,cisatracurium,yes
+DB00567,drugbank_id,db00567,cephalexin,yes
+DB00569,drugbank_id,db00569,fondaparinux,yes
+DB00570,drugbank_id,db00570,vinblastine,yes
+DB00571,drugbank_id,db00571,propranolol,yes
+DB00572,drugbank_id,db00572,atropine,yes
+DB00573,drugbank_id,db00573,fenoprofen,yes
+DB00575,drugbank_id,db00575,clonidine,yes
+DB00577,drugbank_id,db00577,valaciclovir,yes
+DB00578,drugbank_id,db00578,carbenicillin,yes
+DB00581,drugbank_id,db00581,lactulose,yes
+DB00582,drugbank_id,db00582,voriconazole,yes
+DB00583,drugbank_id,db00583,levocarnitine,yes
+DB00584,drugbank_id,db00584,enalapril,yes
+DB00585,drugbank_id,db00585,nizatidine,yes
+DB00586,drugbank_id,db00586,diclofenac,yes
+DB00588,drugbank_id,db00588,fluticasone propionate,no
+DB00590,drugbank_id,db00590,doxazosin,yes
+DB00591,drugbank_id,db00591,fluocinolone acetonide,yes
+DB00593,drugbank_id,db00593,ethosuximide,yes
+DB00594,drugbank_id,db00594,amiloride,yes
+DB00595,drugbank_id,db00595,oxytetracycline,yes
+DB00596,drugbank_id,db00596,ulobetasol,yes
+DB00598,drugbank_id,db00598,labetalol,yes
+DB00599,drugbank_id,db00599,thiopental,yes
+DB00601,drugbank_id,db00601,linezolid,yes
+DB00602,drugbank_id,db00602,ivermectin,yes
+DB00603,drugbank_id,db00603,medroxyprogesterone acetate,yes
+DB00604,drugbank_id,db00604,cisapride,yes
+DB00605,drugbank_id,db00605,sulindac,yes
+DB00606,drugbank_id,db00606,cyclothiazide,no
+DB00607,drugbank_id,db00607,nafcillin,yes
+DB00608,drugbank_id,db00608,chloroquine,yes
+DB00609,drugbank_id,db00609,ethionamide,yes
+DB00610,drugbank_id,db00610,metaraminol,yes
+DB00611,drugbank_id,db00611,butorphanol,yes
+DB00612,drugbank_id,db00612,bisoprolol,yes
+DB00613,drugbank_id,db00613,amodiaquine,no
+DB00615,drugbank_id,db00615,rifabutin,yes
+DB00618,drugbank_id,db00618,demeclocycline,yes
+DB00619,drugbank_id,db00619,imatinib,yes
+DB00620,drugbank_id,db00620,triamcinolone,yes
+DB00621,drugbank_id,db00621,oxandrolone,yes
+DB00622,drugbank_id,db00622,nicardipine,yes
+DB00623,drugbank_id,db00623,fluphenazine,yes
+DB00624,drugbank_id,db00624,testosterone,yes
+DB00625,drugbank_id,db00625,efavirenz,yes
+DB00626,drugbank_id,db00626,bacitracin,yes
+DB00627,drugbank_id,db00627,niacin,yes
+DB00628,drugbank_id,db00628,clorazepic acid,yes
+DB00630,drugbank_id,db00630,alendronic acid,yes
+DB00631,drugbank_id,db00631,clofarabine,yes
+DB00633,drugbank_id,db00633,dexmedetomidine,yes
+DB00634,drugbank_id,db00634,sulfacetamide,yes
+DB00635,drugbank_id,db00635,prednisone,yes
+DB00637,drugbank_id,db00637,astemizole,yes
+DB00639,drugbank_id,db00639,butoconazole,no
+DB00640,drugbank_id,db00640,adenosine,yes
+DB00641,drugbank_id,db00641,simvastatin,yes
+DB00642,drugbank_id,db00642,pemetrexed,yes
+DB00643,drugbank_id,db00643,mebendazole,yes
+DB00648,drugbank_id,db00648,mitotane,yes
+DB00649,drugbank_id,db00649,stavudine,yes
+DB00650,drugbank_id,db00650,leucovorin,yes
+DB00651,drugbank_id,db00651,dyphylline,yes
+DB00652,drugbank_id,db00652,pentazocine,yes
+DB00653,drugbank_id,db00653,magnesium sulfate,yes
+DB00654,drugbank_id,db00654,latanoprost,yes
+DB00656,drugbank_id,db00656,trazodone,yes
+DB00657,drugbank_id,db00657,mecamylamine,yes
+DB00658,drugbank_id,db00658,sevelamer,yes
+DB00660,drugbank_id,db00660,metaxalone,yes
+DB00661,drugbank_id,db00661,verapamil,yes
+DB00662,drugbank_id,db00662,trimethobenzamide,yes
+DB00665,drugbank_id,db00665,nilutamide,yes
+DB00666,drugbank_id,db00666,nafarelin,no
+DB00668,drugbank_id,db00668,epinephrine,yes
+DB00669,drugbank_id,db00669,sumatriptan,yes
+DB00671,drugbank_id,db00671,cefixime,yes
+DB00672,drugbank_id,db00672,chlorpropamide,yes
+DB00673,drugbank_id,db00673,aprepitant,yes
+DB00674,drugbank_id,db00674,galantamine,yes
+DB00675,drugbank_id,db00675,tamoxifen,yes
+DB00677,drugbank_id,db00677,isoflurophate,yes
+DB00678,drugbank_id,db00678,losartan,yes
+DB00679,drugbank_id,db00679,thioridazine,yes
+DB00681,drugbank_id,db00681,amphotericin b,yes
+DB00682,drugbank_id,db00682,warfarin,yes
+DB00683,drugbank_id,db00683,midazolam,yes
+DB00684,drugbank_id,db00684,tobramycin,yes
+DB00686,drugbank_id,db00686,pentosan polysulfate,yes
+DB00687,drugbank_id,db00687,fludrocortisone,yes
+DB00688,drugbank_id,db00688,mycophenolate mofetil,yes
+DB00689,drugbank_id,db00689,cephaloglycin,no
+DB00690,drugbank_id,db00690,flurazepam,yes
+DB00691,drugbank_id,db00691,moexipril,yes
+DB00692,drugbank_id,db00692,phentolamine,yes
+DB00694,drugbank_id,db00694,daunorubicin,yes
+DB00695,drugbank_id,db00695,furosemide,yes
+DB00696,drugbank_id,db00696,ergotamine,yes
+DB00697,drugbank_id,db00697,tizanidine,yes
+DB00698,drugbank_id,db00698,nitrofurantoin,yes
+DB00700,drugbank_id,db00700,eplerenone,yes
+DB00703,drugbank_id,db00703,methazolamide,yes
+DB00704,drugbank_id,db00704,naltrexone,yes
+DB00705,drugbank_id,db00705,delavirdine,yes
+DB00706,drugbank_id,db00706,tamsulosin,yes
+DB00707,drugbank_id,db00707,porfimer sodium,yes
+DB00708,drugbank_id,db00708,sufentanil,yes
+DB00709,drugbank_id,db00709,lamivudine,yes
+DB00710,drugbank_id,db00710,ibandronate,yes
+DB00712,drugbank_id,db00712,flurbiprofen,yes
+DB00713,drugbank_id,db00713,oxacillin,yes
+DB00714,drugbank_id,db00714,apomorphine,yes
+DB00715,drugbank_id,db00715,paroxetine,yes
+DB00717,drugbank_id,db00717,norethisterone,yes
+DB00718,drugbank_id,db00718,adefovir dipivoxil,yes
+DB00720,drugbank_id,db00720,clodronic acid,no
+DB00721,drugbank_id,db00721,procaine,yes
+DB00722,drugbank_id,db00722,lisinopril,yes
+DB00723,drugbank_id,db00723,methoxamine,yes
+DB00724,drugbank_id,db00724,imiquimod,yes
+DB00726,drugbank_id,db00726,trimipramine,yes
+DB00727,drugbank_id,db00727,nitroglycerin,yes
+DB00728,drugbank_id,db00728,rocuronium,yes
+DB00730,drugbank_id,db00730,thiabendazole,yes
+DB00731,drugbank_id,db00731,nateglinide,yes
+DB00732,drugbank_id,db00732,atracurium besylate,no
+DB00734,drugbank_id,db00734,risperidone,yes
+DB00736,drugbank_id,db00736,esomeprazole,yes
+DB00737,drugbank_id,db00737,meclizine,yes
+DB00738,drugbank_id,db00738,pentamidine,yes
+DB00739,drugbank_id,db00739,hetacillin,no
+DB00740,drugbank_id,db00740,riluzole,yes
+DB00741,drugbank_id,db00741,hydrocortisone,yes
+DB00742,drugbank_id,db00742,mannitol,yes
+DB00743,drugbank_id,db00743,gadobenic acid,yes
+DB00744,drugbank_id,db00744,zileuton,yes
+DB00745,drugbank_id,db00745,modafinil,yes
+DB00746,drugbank_id,db00746,deferoxamine,yes
+DB00747,drugbank_id,db00747,scopolamine,yes
+DB00748,drugbank_id,db00748,carbinoxamine,yes
+DB00749,drugbank_id,db00749,etodolac,yes
+DB00750,drugbank_id,db00750,prilocaine,yes
+DB00752,drugbank_id,db00752,tranylcypromine,yes
+DB00753,drugbank_id,db00753,isoflurane,yes
+DB00754,drugbank_id,db00754,ethotoin,yes
+DB00755,drugbank_id,db00755,tretinoin,yes
+DB00756,drugbank_id,db00756,hexachlorophene,yes
+DB00757,drugbank_id,db00757,dolasetron,yes
+DB00758,drugbank_id,db00758,clopidogrel,yes
+DB00759,drugbank_id,db00759,tetracycline,yes
+DB00760,drugbank_id,db00760,meropenem,yes
+DB00761,drugbank_id,db00761,potassium chloride,yes
+DB00762,drugbank_id,db00762,irinotecan,yes
+DB00763,drugbank_id,db00763,methimazole,yes
+DB00764,drugbank_id,db00764,mometasone,no
+DB00765,drugbank_id,db00765,metyrosine,yes
+DB00766,drugbank_id,db00766,clavulanic acid,yes
+DB00767,drugbank_id,db00767,benzquinamide,no
+DB00768,drugbank_id,db00768,olopatadine,yes
+DB00769,drugbank_id,db00769,hydrocortamate,no
+DB00770,drugbank_id,db00770,alprostadil,yes
+DB00771,drugbank_id,db00771,clidinium,yes
+DB00773,drugbank_id,db00773,etoposide,yes
+DB00774,drugbank_id,db00774,hydroflumethiazide,yes
+DB00775,drugbank_id,db00775,tirofiban,yes
+DB00776,drugbank_id,db00776,oxcarbazepine,yes
+DB00779,drugbank_id,db00779,nalidixic acid,yes
+DB00780,drugbank_id,db00780,phenelzine,yes
+DB00781,drugbank_id,db00781,polymyxin b,yes
+DB00782,drugbank_id,db00782,propantheline,yes
+DB00783,drugbank_id,db00783,estradiol,yes
+DB00784,drugbank_id,db00784,mefenamic acid,yes
+DB00787,drugbank_id,db00787,acyclovir,yes
+DB00788,drugbank_id,db00788,naproxen,yes
+DB00790,drugbank_id,db00790,perindopril,yes
+DB00794,drugbank_id,db00794,primidone,yes
+DB00795,drugbank_id,db00795,sulfasalazine,yes
+DB00796,drugbank_id,db00796,candesartan cilexetil,no
+DB00798,drugbank_id,db00798,gentamicin,yes
+DB00801,drugbank_id,db00801,halazepam,yes
+DB00802,drugbank_id,db00802,alfentanil,yes
+DB00803,drugbank_id,db00803,colistin,no
+DB00804,drugbank_id,db00804,dicyclomine,yes
+DB00806,drugbank_id,db00806,pentoxifylline,yes
+DB00808,drugbank_id,db00808,indapamide,yes
+DB00811,drugbank_id,db00811,ribavirin,yes
+DB00813,drugbank_id,db00813,fentanyl,yes
+DB00814,drugbank_id,db00814,meloxicam,yes
+DB00816,drugbank_id,db00816,orciprenaline,yes
+DB00818,drugbank_id,db00818,propofol,yes
+DB00819,drugbank_id,db00819,acetazolamide,yes
+DB00820,drugbank_id,db00820,tadalafil,yes
+DB00821,drugbank_id,db00821,carprofen,no
+DB00822,drugbank_id,db00822,disulfiram,yes
+DB00823,drugbank_id,db00823,ethynodiol diacetate,no
+DB00828,drugbank_id,db00828,fosfomycin,yes
+DB00829,drugbank_id,db00829,diazepam,yes
+DB00830,drugbank_id,db00830,phenmetrazine,no
+DB00831,drugbank_id,db00831,trifluoperazine,yes
+DB00832,drugbank_id,db00832,phensuximide,yes
+DB00833,drugbank_id,db00833,cefaclor,yes
+DB00834,drugbank_id,db00834,mifepristone,yes
+DB00835,drugbank_id,db00835,brompheniramine,yes
+DB00836,drugbank_id,db00836,loperamide,yes
+DB00837,drugbank_id,db00837,progabide,no
+DB00838,drugbank_id,db00838,clocortolone,yes
+DB00839,drugbank_id,db00839,tolazamide,yes
+DB00841,drugbank_id,db00841,dobutamine,yes
+DB00842,drugbank_id,db00842,oxazepam,yes
+DB00843,drugbank_id,db00843,donepezil,yes
+DB00844,drugbank_id,db00844,nalbuphine,yes
+DB00846,drugbank_id,db00846,flurandrenolide,yes
+DB00847,drugbank_id,db00847,cysteamine,no
+DB00849,drugbank_id,db00849,methylphenobarbital,yes
+DB00850,drugbank_id,db00850,perphenazine,yes
+DB00851,drugbank_id,db00851,dacarbazine,yes
+DB00852,drugbank_id,db00852,pseudoephedrine,yes
+DB00853,drugbank_id,db00853,temozolomide,yes
+DB00854,drugbank_id,db00854,levorphanol,yes
+DB00855,drugbank_id,db00855,aminolevulinic acid,yes
+DB00857,drugbank_id,db00857,terbinafine,yes
+DB00859,drugbank_id,db00859,penicillamine,yes
+DB00860,drugbank_id,db00860,prednisolone,yes
+DB00861,drugbank_id,db00861,diflunisal,yes
+DB00862,drugbank_id,db00862,vardenafil,yes
+DB00863,drugbank_id,db00863,ranitidine,yes
+DB00864,drugbank_id,db00864,tacrolimus,yes
+DB00865,drugbank_id,db00865,benzphetamine,yes
+DB00867,drugbank_id,db00867,ritodrine,yes
+DB00869,drugbank_id,db00869,dorzolamide,yes
+DB00871,drugbank_id,db00871,terbutaline,yes
+DB00872,drugbank_id,db00872,conivaptan,yes
+DB00873,drugbank_id,db00873,loteprednol,yes
+DB00875,drugbank_id,db00875,flupentixol,no
+DB00876,drugbank_id,db00876,eprosartan,yes
+DB00877,drugbank_id,db00877,sirolimus,yes
+DB00879,drugbank_id,db00879,emtricitabine,yes
+DB00880,drugbank_id,db00880,chlorothiazide,yes
+DB00881,drugbank_id,db00881,quinapril,yes
+DB00882,drugbank_id,db00882,clomifene,yes
+DB00883,drugbank_id,db00883,isosorbide dinitrate,yes
+DB00884,drugbank_id,db00884,risedronic acid,yes
+DB00887,drugbank_id,db00887,bumetanide,yes
+DB00888,drugbank_id,db00888,mechlorethamine,yes
+DB00889,drugbank_id,db00889,granisetron,yes
+DB00891,drugbank_id,db00891,sulfapyridine,no
+DB00893,drugbank_id,db00893,iron dextran,yes
+DB00895,drugbank_id,db00895,benzylpenicilloyl polylysine,no
+DB00896,drugbank_id,db00896,rimexolone,yes
+DB00897,drugbank_id,db00897,triazolam,yes
+DB00898,drugbank_id,db00898,ethanol,yes
+DB00899,drugbank_id,db00899,remifentanil,yes
+DB00900,drugbank_id,db00900,didanosine,yes
+DB00903,drugbank_id,db00903,etacrynic acid,yes
+DB00904,drugbank_id,db00904,ondansetron,yes
+DB00905,drugbank_id,db00905,bimatoprost,yes
+DB00906,drugbank_id,db00906,tiagabine,yes
+DB00907,drugbank_id,db00907,cocaine,yes
+DB00908,drugbank_id,db00908,quinidine,yes
+DB00909,drugbank_id,db00909,zonisamide,yes
+DB00910,drugbank_id,db00910,paricalcitol,yes
+DB00911,drugbank_id,db00911,tinidazole,yes
+DB00912,drugbank_id,db00912,repaglinide,yes
+DB00915,drugbank_id,db00915,amantadine,yes
+DB00916,drugbank_id,db00916,metronidazole,yes
+DB00917,drugbank_id,db00917,dinoprostone,yes
+DB00918,drugbank_id,db00918,almotriptan,yes
+DB00919,drugbank_id,db00919,spectinomycin,yes
+DB00921,drugbank_id,db00921,buprenorphine,yes
+DB00923,drugbank_id,db00923,ceforanide,no
+DB00924,drugbank_id,db00924,cyclobenzaprine,yes
+DB00925,drugbank_id,db00925,phenoxybenzamine,yes
+DB00927,drugbank_id,db00927,famotidine,yes
+DB00928,drugbank_id,db00928,azacitidine,yes
+DB00929,drugbank_id,db00929,misoprostol,yes
+DB00930,drugbank_id,db00930,colesevelam,yes
+DB00932,drugbank_id,db00932,tipranavir,yes
+DB00933,drugbank_id,db00933,mesoridazine,yes
+DB00934,drugbank_id,db00934,maprotiline,yes
+DB00935,drugbank_id,db00935,oxymetazoline,yes
+DB00937,drugbank_id,db00937,diethylpropion,yes
+DB00938,drugbank_id,db00938,salmeterol,yes
+DB00945,drugbank_id,db00945,acetylsalicylic acid,yes
+DB00946,drugbank_id,db00946,phenprocoumon,no
+DB00948,drugbank_id,db00948,mezlocillin,yes
+DB00949,drugbank_id,db00949,felbamate,yes
+DB00950,drugbank_id,db00950,fexofenadine,yes
+DB00951,drugbank_id,db00951,isoniazid,yes
+DB00952,drugbank_id,db00952,naratriptan,yes
+DB00953,drugbank_id,db00953,rizatriptan,yes
+DB00955,drugbank_id,db00955,netilmicin,yes
+DB00956,drugbank_id,db00956,hydrocodone,yes
+DB00957,drugbank_id,db00957,norgestimate,yes
+DB00958,drugbank_id,db00958,carboplatin,yes
+DB00959,drugbank_id,db00959,methylprednisolone,yes
+DB00960,drugbank_id,db00960,pindolol,yes
+DB00961,drugbank_id,db00961,mepivacaine,yes
+DB00962,drugbank_id,db00962,zaleplon,yes
+DB00963,drugbank_id,db00963,bromfenac,yes
+DB00964,drugbank_id,db00964,apraclonidine,yes
+DB00965,drugbank_id,db00965,ethiodized oil,yes
+DB00966,drugbank_id,db00966,telmisartan,yes
+DB00967,drugbank_id,db00967,desloratadine,yes
+DB00968,drugbank_id,db00968,methyldopa,yes
+DB00969,drugbank_id,db00969,alosetron,yes
+DB00970,drugbank_id,db00970,dactinomycin,yes
+DB00972,drugbank_id,db00972,azelastine,yes
+DB00973,drugbank_id,db00973,ezetimibe,yes
+DB00974,drugbank_id,db00974,edetic acid,no
+DB00975,drugbank_id,db00975,dipyridamole,yes
+DB00976,drugbank_id,db00976,telithromycin,yes
+DB00977,drugbank_id,db00977,ethinylestradiol,yes
+DB00979,drugbank_id,db00979,cyclopentolate,yes
+DB00980,drugbank_id,db00980,ramelteon,yes
+DB00981,drugbank_id,db00981,physostigmine,yes
+DB00982,drugbank_id,db00982,isotretinoin,yes
+DB00983,drugbank_id,db00983,formoterol,yes
+DB00984,drugbank_id,db00984,nandrolone phenpropionate,no
+DB00985,drugbank_id,db00985,dimenhydrinate,yes
+DB00986,drugbank_id,db00986,glycopyrronium,yes
+DB00987,drugbank_id,db00987,cytarabine,yes
+DB00988,drugbank_id,db00988,dopamine,yes
+DB00989,drugbank_id,db00989,rivastigmine,yes
+DB00990,drugbank_id,db00990,exemestane,yes
+DB00991,drugbank_id,db00991,oxaprozin,yes
+DB00993,drugbank_id,db00993,azathioprine,yes
+DB00994,drugbank_id,db00994,neomycin,yes
+DB00996,drugbank_id,db00996,gabapentin,yes
+DB00997,drugbank_id,db00997,doxorubicin,yes
+DB00998,drugbank_id,db00998,frovatriptan,yes
+DB00999,drugbank_id,db00999,hydrochlorothiazide,yes
+DB01000,drugbank_id,db01000,cyclacillin,no
+DB01001,drugbank_id,db01001,albuterol,yes
+DB01002,drugbank_id,db01002,levobupivacaine,yes
+DB01003,drugbank_id,db01003,cromoglicic acid,yes
+DB01004,drugbank_id,db01004,ganciclovir,yes
+DB01005,drugbank_id,db01005,hydroxyurea,yes
+DB01006,drugbank_id,db01006,letrozole,yes
+DB01007,drugbank_id,db01007,tioconazole,yes
+DB01008,drugbank_id,db01008,busulfan,yes
+DB01009,drugbank_id,db01009,ketoprofen,yes
+DB01010,drugbank_id,db01010,edrophonium,yes
+DB01011,drugbank_id,db01011,metyrapone,yes
+DB01012,drugbank_id,db01012,cinacalcet,yes
+DB01013,drugbank_id,db01013,clobetasol propionate,no
+DB01014,drugbank_id,db01014,balsalazide,yes
+DB01015,drugbank_id,db01015,sulfamethoxazole,yes
+DB01016,drugbank_id,db01016,glyburide,yes
+DB01017,drugbank_id,db01017,minocycline,yes
+DB01018,drugbank_id,db01018,guanfacine,yes
+DB01019,drugbank_id,db01019,bethanechol,yes
+DB01020,drugbank_id,db01020,isosorbide mononitrate,yes
+DB01021,drugbank_id,db01021,trichlormethiazide,yes
+DB01022,drugbank_id,db01022,phylloquinone,yes
+DB01023,drugbank_id,db01023,felodipine,yes
+DB01024,drugbank_id,db01024,mycophenolic acid,yes
+DB01026,drugbank_id,db01026,ketoconazole,yes
+DB01029,drugbank_id,db01029,irbesartan,yes
+DB01030,drugbank_id,db01030,topotecan,yes
+DB01032,drugbank_id,db01032,probenecid,yes
+DB01033,drugbank_id,db01033,mercaptopurine,yes
+DB01035,drugbank_id,db01035,procainamide,yes
+DB01036,drugbank_id,db01036,tolterodine,yes
+DB01037,drugbank_id,db01037,selegiline,yes
+DB01038,drugbank_id,db01038,carphenazine,no
+DB01039,drugbank_id,db01039,fenofibrate,yes
+DB01041,drugbank_id,db01041,thalidomide,yes
+DB01042,drugbank_id,db01042,melphalan,yes
+DB01043,drugbank_id,db01043,memantine,yes
+DB01045,drugbank_id,db01045,rifampin,yes
+DB01046,drugbank_id,db01046,lubiprostone,yes
+DB01047,drugbank_id,db01047,fluocinonide,yes
+DB01048,drugbank_id,db01048,abacavir,yes
+DB01049,drugbank_id,db01049,ergoloid mesylate,yes
+DB01050,drugbank_id,db01050,ibuprofen,yes
+DB01053,drugbank_id,db01053,benzylpenicillin,yes
+DB01054,drugbank_id,db01054,nitrendipine,no
+DB01057,drugbank_id,db01057,echothiophate,yes
+DB01058,drugbank_id,db01058,praziquantel,yes
+DB01059,drugbank_id,db01059,norfloxacin,yes
+DB01060,drugbank_id,db01060,amoxicillin,yes
+DB01061,drugbank_id,db01061,azlocillin,no
+DB01062,drugbank_id,db01062,oxybutynin,yes
+DB01063,drugbank_id,db01063,acetophenazine,no
+DB01064,drugbank_id,db01064,isoprenaline,yes
+DB01065,drugbank_id,db01065,melatonin,yes
+DB01066,drugbank_id,db01066,cefditoren,yes
+DB01067,drugbank_id,db01067,glipizide,yes
+DB01068,drugbank_id,db01068,clonazepam,yes
+DB01069,drugbank_id,db01069,promethazine,yes
+DB01070,drugbank_id,db01070,dihydrotachysterol,yes
+DB01071,drugbank_id,db01071,mequitazine,no
+DB01072,drugbank_id,db01072,atazanavir,yes
+DB01073,drugbank_id,db01073,fludarabine,yes
+DB01074,drugbank_id,db01074,perhexiline,no
+DB01075,drugbank_id,db01075,diphenhydramine,yes
+DB01076,drugbank_id,db01076,atorvastatin,yes
+DB01080,drugbank_id,db01080,vigabatrin,yes
+DB01081,drugbank_id,db01081,diphenoxylate,yes
+DB01082,drugbank_id,db01082,streptomycin,yes
+DB01083,drugbank_id,db01083,orlistat,yes
+DB01085,drugbank_id,db01085,pilocarpine,yes
+DB01086,drugbank_id,db01086,benzocaine,yes
+DB01087,drugbank_id,db01087,primaquine,yes
+DB01088,drugbank_id,db01088,iloprost,yes
+DB01093,drugbank_id,db01093,dimethyl sulfoxide,no
+DB01095,drugbank_id,db01095,fluvastatin,yes
+DB01097,drugbank_id,db01097,leflunomide,yes
+DB01098,drugbank_id,db01098,rosuvastatin,yes
+DB01099,drugbank_id,db01099,flucytosine,yes
+DB01100,drugbank_id,db01100,pimozide,yes
+DB01101,drugbank_id,db01101,capecitabine,yes
+DB01103,drugbank_id,db01103,quinacrine,no
+DB01104,drugbank_id,db01104,sertraline,yes
+DB01106,drugbank_id,db01106,levocabastine,no
+DB01109,drugbank_id,db01109,heparin,yes
+DB01110,drugbank_id,db01110,miconazole,yes
+DB01111,drugbank_id,db01111,colistimethate,yes
+DB01112,drugbank_id,db01112,cefuroxime,yes
+DB01113,drugbank_id,db01113,papaverine,yes
+DB01114,drugbank_id,db01114,chlorpheniramine,yes
+DB01115,drugbank_id,db01115,nifedipine,yes
+DB01117,drugbank_id,db01117,atovaquone,yes
+DB01118,drugbank_id,db01118,amiodarone,yes
+DB01119,drugbank_id,db01119,diazoxide,yes
+DB01120,drugbank_id,db01120,gliclazide,no
+DB01124,drugbank_id,db01124,tolbutamide,yes
+DB01126,drugbank_id,db01126,dutasteride,yes
+DB01127,drugbank_id,db01127,econazole,yes
+DB01128,drugbank_id,db01128,bicalutamide,yes
+DB01129,drugbank_id,db01129,rabeprazole,yes
+DB01130,drugbank_id,db01130,prednicarbate,yes
+DB01131,drugbank_id,db01131,proguanil,yes
+DB01132,drugbank_id,db01132,pioglitazone,yes
+DB01133,drugbank_id,db01133,tiludronic acid,yes
+DB01136,drugbank_id,db01136,carvedilol,yes
+DB01137,drugbank_id,db01137,levofloxacin,yes
+DB01138,drugbank_id,db01138,sulfinpyrazone,yes
+DB01139,drugbank_id,db01139,cefapirin,yes
+DB01140,drugbank_id,db01140,cefadroxil,yes
+DB01142,drugbank_id,db01142,doxepin,yes
+DB01143,drugbank_id,db01143,amifostine,yes
+DB01144,drugbank_id,db01144,diclofenamide,yes
+DB01145,drugbank_id,db01145,sulfoxone,no
+DB01147,drugbank_id,db01147,cloxacillin,yes
+DB01148,drugbank_id,db01148,flavoxate,yes
+DB01149,drugbank_id,db01149,nefazodone,yes
+DB01150,drugbank_id,db01150,cefprozil,yes
+DB01151,drugbank_id,db01151,desipramine,yes
+DB01155,drugbank_id,db01155,gemifloxacin,yes
+DB01156,drugbank_id,db01156,bupropion,yes
+DB01158,drugbank_id,db01158,bretylium,yes
+DB01159,drugbank_id,db01159,halothane,yes
+DB01161,drugbank_id,db01161,chloroprocaine,yes
+DB01162,drugbank_id,db01162,terazosin,yes
+DB01163,drugbank_id,db01163,amdinocillin,no
+DB01164,drugbank_id,db01164,calcium chloride,yes
+DB01165,drugbank_id,db01165,ofloxacin,yes
+DB01166,drugbank_id,db01166,cilostazol,yes
+DB01167,drugbank_id,db01167,itraconazole,yes
+DB01168,drugbank_id,db01168,procarbazine,yes
+DB01169,drugbank_id,db01169,arsenic trioxide,yes
+DB01171,drugbank_id,db01171,moclobemide,no
+DB01172,drugbank_id,db01172,kanamycin,yes
+DB01173,drugbank_id,db01173,orphenadrine,yes
+DB01174,drugbank_id,db01174,phenobarbital,yes
+DB01175,drugbank_id,db01175,escitalopram,yes
+DB01176,drugbank_id,db01176,cyclizine,yes
+DB01177,drugbank_id,db01177,idarubicin,yes
+DB01178,drugbank_id,db01178,chlormezanone,yes
+DB01181,drugbank_id,db01181,ifosfamide,yes
+DB01182,drugbank_id,db01182,propafenone,yes
+DB01183,drugbank_id,db01183,naloxone,yes
+DB01184,drugbank_id,db01184,domperidone,no
+DB01185,drugbank_id,db01185,fluoxymesterone,yes
+DB01189,drugbank_id,db01189,desflurane,yes
+DB01190,drugbank_id,db01190,clindamycin,yes
+DB01192,drugbank_id,db01192,oxymorphone,yes
+DB01193,drugbank_id,db01193,acebutolol,yes
+DB01194,drugbank_id,db01194,brinzolamide,yes
+DB01195,drugbank_id,db01195,flecainide,yes
+DB01196,drugbank_id,db01196,estramustine,yes
+DB01197,drugbank_id,db01197,captopril,yes
+DB01198,drugbank_id,db01198,zopiclone,yes
+DB01200,drugbank_id,db01200,bromocriptine,yes
+DB01201,drugbank_id,db01201,rifapentine,yes
+DB01202,drugbank_id,db01202,levetiracetam,yes
+DB01203,drugbank_id,db01203,nadolol,yes
+DB01204,drugbank_id,db01204,mitoxantrone,yes
+DB01205,drugbank_id,db01205,flumazenil,yes
+DB01206,drugbank_id,db01206,lomustine,yes
+DB01207,drugbank_id,db01207,ridogrel,no
+DB01208,drugbank_id,db01208,sparfloxacin,yes
+DB01210,drugbank_id,db01210,levobunolol,yes
+DB01211,drugbank_id,db01211,clarithromycin,yes
+DB01212,drugbank_id,db01212,ceftriaxone,yes
+DB01214,drugbank_id,db01214,metipranolol,yes
+DB01215,drugbank_id,db01215,estazolam,yes
+DB01217,drugbank_id,db01217,anastrozole,yes
+DB01218,drugbank_id,db01218,halofantrine,yes
+DB01219,drugbank_id,db01219,dantrolene,yes
+DB01220,drugbank_id,db01220,rifaximin,yes
+DB01221,drugbank_id,db01221,ketamine,yes
+DB01222,drugbank_id,db01222,budesonide,yes
+DB01223,drugbank_id,db01223,aminophylline,yes
+DB01224,drugbank_id,db01224,quetiapine,yes
+DB01225,drugbank_id,db01225,enoxaparin,yes
+DB01229,drugbank_id,db01229,paclitaxel,yes
+DB01232,drugbank_id,db01232,saquinavir,yes
+DB01233,drugbank_id,db01233,metoclopramide,yes
+DB01234,drugbank_id,db01234,dexamethasone,yes
+DB01235,drugbank_id,db01235,levodopa,yes
+DB01236,drugbank_id,db01236,sevoflurane,yes
+DB01238,drugbank_id,db01238,aripiprazole,yes
+DB01239,drugbank_id,db01239,chlorprothixene,no
+DB01240,drugbank_id,db01240,epoprostenol,yes
+DB01241,drugbank_id,db01241,gemfibrozil,yes
+DB01242,drugbank_id,db01242,clomipramine,yes
+DB01244,drugbank_id,db01244,bepridil,yes
+DB01247,drugbank_id,db01247,isocarboxazid,yes
+DB01248,drugbank_id,db01248,docetaxel,yes
+DB01249,drugbank_id,db01249,iodixanol,yes
+DB01250,drugbank_id,db01250,olsalazine,yes
+DB01251,drugbank_id,db01251,gliquidone,no
+DB01253,drugbank_id,db01253,ergometrine,yes
+DB01254,drugbank_id,db01254,dasatinib,yes
+DB01255,drugbank_id,db01255,lisdexamfetamine,yes
+DB01256,drugbank_id,db01256,retapamulin,yes
+DB01257,drugbank_id,db01257,eculizumab,yes
+DB01259,drugbank_id,db01259,lapatinib,yes
+DB01260,drugbank_id,db01260,desonide,yes
+DB01261,drugbank_id,db01261,sitagliptin,yes
+DB01262,drugbank_id,db01262,decitabine,yes
+DB01263,drugbank_id,db01263,posaconazole,yes
+DB01264,drugbank_id,db01264,darunavir,yes
+DB01265,drugbank_id,db01265,telbivudine,yes
+DB01267,drugbank_id,db01267,paliperidone,yes
+DB01268,drugbank_id,db01268,sunitinib,yes
+DB01269,drugbank_id,db01269,panitumumab,yes
+DB01270,drugbank_id,db01270,ranibizumab,no
+DB01273,drugbank_id,db01273,varenicline,yes
+DB01274,drugbank_id,db01274,arformoterol,yes
+DB01275,drugbank_id,db01275,hydralazine,yes
+DB01276,drugbank_id,db01276,exenatide,yes
+DB01277,drugbank_id,db01277,mecasermin,yes
+DB01278,drugbank_id,db01278,pramlintide,yes
+DB01280,drugbank_id,db01280,nelarabine,yes
+DB01281,drugbank_id,db01281,abatacept,yes
+DB01282,drugbank_id,db01282,carbetocin,no
+DB01284,drugbank_id,db01284,tetracosactide,yes
+DB01285,drugbank_id,db01285,corticotropin,yes
+DB01288,drugbank_id,db01288,fenoterol,no
+DB01291,drugbank_id,db01291,pirbuterol,yes
+DB01294,drugbank_id,db01294,bismuth subsalicylate,yes
+DB01296,drugbank_id,db01296,glucosamine,yes
+DB01298,drugbank_id,db01298,sulfacytine,no
+DB01306,drugbank_id,db01306,insulin aspart,yes
+DB01307,drugbank_id,db01307,insulin detemir,yes
+DB01309,drugbank_id,db01309,insulin glulisine,yes
+DB01319,drugbank_id,db01319,fosamprenavir,yes
+DB01320,drugbank_id,db01320,fosphenytoin,yes
+DB01323,drugbank_id,db01323,st john s wort,yes
+DB01326,drugbank_id,db01326,cefamandole,yes
+DB01327,drugbank_id,db01327,cefazolin,yes
+DB01328,drugbank_id,db01328,cefonicid,yes
+DB01329,drugbank_id,db01329,cefoperazone,yes
+DB01330,drugbank_id,db01330,cefotetan,yes
+DB01331,drugbank_id,db01331,cefoxitin,yes
+DB01332,drugbank_id,db01332,ceftizoxime,yes
+DB01333,drugbank_id,db01333,cefradine,yes
+DB01337,drugbank_id,db01337,pancuronium,yes
+DB01339,drugbank_id,db01339,vecuronium,yes
+DB01340,drugbank_id,db01340,cilazapril,no
+DB01344,drugbank_id,db01344,tolevamer,yes
+DB01351,drugbank_id,db01351,amobarbital,yes
+DB01353,drugbank_id,db01353,butobarbital,no
+DB01354,drugbank_id,db01354,heptabarbital,no
+DB01355,drugbank_id,db01355,hexobarbital,no
+DB01356,drugbank_id,db01356,lithium cation,no
+DB01357,drugbank_id,db01357,mestranol,yes
+DB01359,drugbank_id,db01359,penbutolol,yes
+DB01362,drugbank_id,db01362,iohexol,yes
+DB01363,drugbank_id,db01363,ephedra sinica root,no
+DB01364,drugbank_id,db01364,ephedrine,yes
+DB01365,drugbank_id,db01365,mephentermine,yes
+DB01367,drugbank_id,db01367,rasagiline,yes
+DB01369,drugbank_id,db01369,quinupristin,yes
+DB01377,drugbank_id,db01377,magnesium oxide,yes
+DB01380,drugbank_id,db01380,cortisone acetate,no
+DB01381,drugbank_id,db01381,ginkgo biloba,yes
+DB01390,drugbank_id,db01390,sodium bicarbonate,yes
+DB01392,drugbank_id,db01392,yohimbine,yes
+DB01393,drugbank_id,db01393,bezafibrate,no
+DB01394,drugbank_id,db01394,colchicine,yes
+DB01395,drugbank_id,db01395,drospirenone,yes
+DB01397,drugbank_id,db01397,magnesium salicylate,no
+DB01398,drugbank_id,db01398,,no
+DB01399,drugbank_id,db01399,salsalate,yes
+DB01400,drugbank_id,db01400,neostigmine,yes
+DB01403,drugbank_id,db01403,methotrimeprazine,yes
+DB01406,drugbank_id,db01406,danazol,yes
+DB01407,drugbank_id,db01407,clenbuterol,no
+DB01408,drugbank_id,db01408,bambuterol,no
+DB01409,drugbank_id,db01409,tiotropium,yes
+DB01410,drugbank_id,db01410,ciclesonide,yes
+DB01411,drugbank_id,db01411,pranlukast,no
+DB01413,drugbank_id,db01413,cefepime,yes
+DB01414,drugbank_id,db01414,cefacetrile,no
+DB01415,drugbank_id,db01415,ceftibuten,yes
+DB01416,drugbank_id,db01416,cefpodoxime,yes
+DB01418,drugbank_id,db01418,acenocoumarol,yes
+DB01427,drugbank_id,db01427,amrinone,yes
+DB01432,drugbank_id,db01432,cholestyramine,yes
+DB01435,drugbank_id,db01435,antipyrine,no
+DB01436,drugbank_id,db01436,alfacalcidol,no
+DB01437,drugbank_id,db01437,glutethimide,no
+DB01438,drugbank_id,db01438,phenazopyridine,yes
+DB01440,drugbank_id,db01440,gamma-hydroxybutyric acid,no
+DB01463,drugbank_id,db01463,fencamfamin,no
+DB01489,drugbank_id,db01489,camazepam,no
+DB01501,drugbank_id,db01501,difenoxin,yes
+DB01511,drugbank_id,db01511,delorazepam,no
+DB01544,drugbank_id,db01544,flunitrazepam,no
+DB01551,drugbank_id,db01551,dihydrocodeine,yes
+DB01553,drugbank_id,db01553,cloxazolam,no
+DB01556,drugbank_id,db01556,chlorphentermine,no
+DB01558,drugbank_id,db01558,bromazepam,no
+DB01559,drugbank_id,db01559,clotiazepam,no
+DB01560,drugbank_id,db01560,cathinone,no
+DB01563,drugbank_id,db01563,chloral hydrate,yes
+DB01567,drugbank_id,db01567,fludiazepam,no
+DB01575,drugbank_id,db01575,kaolin,yes
+DB01576,drugbank_id,db01576,dextroamphetamine,yes
+DB01577,drugbank_id,db01577,metamfetamine,yes
+DB01579,drugbank_id,db01579,phendimetrazine,yes
+DB01581,drugbank_id,db01581,sulfamerazine,no
+DB01582,drugbank_id,db01582,sulfamethazine,no
+DB01583,drugbank_id,db01583,liotrix,yes
+DB01586,drugbank_id,db01586,ursodeoxycholic acid,yes
+DB01587,drugbank_id,db01587,ketazolam,no
+DB01589,drugbank_id,db01589,quazepam,yes
+DB01590,drugbank_id,db01590,everolimus,yes
+DB01591,drugbank_id,db01591,solifenacin,yes
+DB01592,drugbank_id,db01592,iron,no
+DB01593,drugbank_id,db01593,zinc,no
+DB01594,drugbank_id,db01594,cinolazepam,no
+DB01595,drugbank_id,db01595,nitrazepam,yes
+DB01597,drugbank_id,db01597,cilastatin,no
+DB01598,drugbank_id,db01598,imipenem,yes
+DB01600,drugbank_id,db01600,tiaprofenic acid,no
+DB01601,drugbank_id,db01601,lopinavir,yes
+DB01602,drugbank_id,db01602,bacampicillin,yes
+DB01603,drugbank_id,db01603,meticillin,yes
+DB01604,drugbank_id,db01604,pivampicillin,no
+DB01605,drugbank_id,db01605,pivmecillinam,no
+DB01606,drugbank_id,db01606,tazobactam,no
+DB01607,drugbank_id,db01607,ticarcillin,yes
+DB01609,drugbank_id,db01609,deferasirox,yes
+DB01610,drugbank_id,db01610,valganciclovir,yes
+DB01611,drugbank_id,db01611,hydroxychloroquine,yes
+DB01612,drugbank_id,db01612,amyl nitrite,yes
+DB01613,drugbank_id,db01613,erythrityl tetranitrate,no
+DB01614,drugbank_id,db01614,acepromazine,no
+DB01618,drugbank_id,db01618,molindone,yes
+DB01620,drugbank_id,db01620,pheniramine,no
+DB01621,drugbank_id,db01621,pipotiazine,no
+DB01623,drugbank_id,db01623,thiothixene,yes
+DB01624,drugbank_id,db01624,zuclopenthixol,no
+DB01627,drugbank_id,db01627,lincomycin,yes
+DB01656,drugbank_id,db01656,roflumilast,yes
+DB01708,drugbank_id,db01708,prasterone,no
+DB01764,drugbank_id,db01764,dalfopristin,yes
+DB01878,drugbank_id,db01878,benzophenone,no
+DB02300,drugbank_id,db02300,calcipotriol,yes
+DB02546,drugbank_id,db02546,vorinostat,yes
+DB02659,drugbank_id,db02659,cholic acid,yes
+DB02701,drugbank_id,db02701,nicotinamide,yes
+DB02703,drugbank_id,db02703,fusidic acid,no
+DB02901,drugbank_id,db02901,stanolone,no
+DB03128,drugbank_id,db03128,acetylcholine,yes
+DB03615,drugbank_id,db03615,ribostamycin,no
+DB03619,drugbank_id,db03619,deoxycholic acid,yes
+DB03754,drugbank_id,db03754,tromethamine,yes
+DB03793,drugbank_id,db03793,benzoic acid,no
+DB03880,drugbank_id,db03880,batimastat,no
+DB04272,drugbank_id,db04272,citric acid,yes
+DB04339,drugbank_id,db04339,carbocisteine,no
+DB04348,drugbank_id,db04348,taurocholic acid,no
+DB04570,drugbank_id,db04570,latamoxef,no
+DB04571,drugbank_id,db04571,trioxsalen,yes
+DB04572,drugbank_id,db04572,thiotepa,yes
+DB04574,drugbank_id,db04574,estrone sulfate,yes
+DB04711,drugbank_id,db04711,iodipamide,yes
+DB04817,drugbank_id,db04817,metamizole,no
+DB04825,drugbank_id,db04825,prenylamine,no
+DB04831,drugbank_id,db04831,tienilic acid,no
+DB04835,drugbank_id,db04835,maraviroc,yes
+DB04837,drugbank_id,db04837,clofedanol,yes
+DB04839,drugbank_id,db04839,cyproterone acetate,no
+DB04841,drugbank_id,db04841,flunarizine,no
+DB04842,drugbank_id,db04842,fluspirilene,no
+DB04843,drugbank_id,db04843,mepenzolate,yes
+DB04844,drugbank_id,db04844,tetrabenazine,yes
+DB04845,drugbank_id,db04845,ixabepilone,yes
+DB04854,drugbank_id,db04854,febuxostat,yes
+DB04855,drugbank_id,db04855,dronedarone,yes
+DB04861,drugbank_id,db04861,nebivolol,yes
+DB04865,drugbank_id,db04865,omacetaxine mepesuccinate,yes
+DB04868,drugbank_id,db04868,nilotinib,yes
+DB04871,drugbank_id,db04871,lorcaserin,yes
+DB04876,drugbank_id,db04876,vildagliptin,no
+DB04884,drugbank_id,db04884,dapoxetine,no
+DB04895,drugbank_id,db04895,pegaptanib,yes
+DB04896,drugbank_id,db04896,milnacipran,yes
+DB04897,drugbank_id,db04897,lucinactant,no
+DB04899,drugbank_id,db04899,nesiritide,yes
+DB04905,drugbank_id,db04905,tesmilifene,no
+DB04908,drugbank_id,db04908,flibanserin,yes
+DB04910,drugbank_id,db04910,oxibendazole,no
+DB04911,drugbank_id,db04911,oritavancin,yes
+DB04918,drugbank_id,db04918,ceftobiprole,no
+DB04920,drugbank_id,db04920,clevidipine,yes
+DB04924,drugbank_id,db04924,itopride,no
+DB04938,drugbank_id,db04938,ospemifene,yes
+DB04946,drugbank_id,db04946,iloperidone,yes
+DB04951,drugbank_id,db04951,pirfenidone,yes
+DB04953,drugbank_id,db04953,ezogabine,yes
+DB04982,drugbank_id,db04982,talampanel,no
+DB05015,drugbank_id,db05015,belinostat,yes
+DB05039,drugbank_id,db05039,indacaterol,yes
+DB05109,drugbank_id,db05109,trabectedin,yes
+DB05239,drugbank_id,db05239,cobimetinib,yes
+DB05245,drugbank_id,db05245,silver sulfadiazine,yes
+DB05246,drugbank_id,db05246,methsuximide,yes
+DB05259,drugbank_id,db05259,glatiramer,yes
+DB05266,drugbank_id,db05266,ibudilast,no
+DB05271,drugbank_id,db05271,rotigotine,yes
+DB05278,drugbank_id,db05278,,no
+DB05294,drugbank_id,db05294,vandetanib,yes
+DB05351,drugbank_id,db05351,dexlansoprazole,yes
+DB05521,drugbank_id,db05521,telaprevir,yes
+DB05528,drugbank_id,db05528,mipomersen,yes
+DB05578,drugbank_id,db05578,ramucirumab,yes
+DB05676,drugbank_id,db05676,apremilast,yes
+DB05679,drugbank_id,db05679,ustekinumab,yes
+DB05773,drugbank_id,db05773,trastuzumab emtansine,yes
+DB05812,drugbank_id,db05812,abiraterone,yes
+DB05829,drugbank_id,db05829,parathyroid hormone,yes
+DB06144,drugbank_id,db06144,sertindole,no
+DB06145,drugbank_id,db06145,spiramycin,no
+DB06148,drugbank_id,db06148,mianserin,no
+DB06153,drugbank_id,db06153,pizotifen,no
+DB06168,drugbank_id,db06168,canakinumab,yes
+DB06176,drugbank_id,db06176,romidepsin,yes
+DB06186,drugbank_id,db06186,ipilimumab,yes
+DB06196,drugbank_id,db06196,icatibant,yes
+DB06201,drugbank_id,db06201,rufinamide,yes
+DB06203,drugbank_id,db06203,alogliptin,yes
+DB06204,drugbank_id,db06204,tapentadol,yes
+DB06206,drugbank_id,db06206,sugammadex,yes
+DB06207,drugbank_id,db06207,silodosin,yes
+DB06209,drugbank_id,db06209,prasugrel,yes
+DB06210,drugbank_id,db06210,eltrombopag,yes
+DB06211,drugbank_id,db06211,doripenem,yes
+DB06212,drugbank_id,db06212,tolvaptan,yes
+DB06213,drugbank_id,db06213,regadenoson,yes
+DB06216,drugbank_id,db06216,asenapine,yes
+DB06218,drugbank_id,db06218,lacosamide,yes
+DB06219,drugbank_id,db06219,dalbavancin,yes
+DB06228,drugbank_id,db06228,rivaroxaban,yes
+DB06237,drugbank_id,db06237,avanafil,yes
+DB06262,drugbank_id,db06262,droxidopa,yes
+DB06268,drugbank_id,db06268,sitaxentan,no
+DB06271,drugbank_id,db06271,sulodexide,no
+DB06273,drugbank_id,db06273,tocilizumab,yes
+DB06274,drugbank_id,db06274,alvimopan,yes
+DB06282,drugbank_id,db06282,levocetirizine,yes
+DB06283,drugbank_id,db06283,ziconotide,yes
+DB06287,drugbank_id,db06287,temsirolimus,yes
+DB06288,drugbank_id,db06288,amisulpride,yes
+DB06290,drugbank_id,db06290,simeprevir,yes
+DB06292,drugbank_id,db06292,dapagliflozin,yes
+DB06335,drugbank_id,db06335,saxagliptin,yes
+DB06366,drugbank_id,db06366,pertuzumab,yes
+DB06372,drugbank_id,db06372,rilonacept,yes
+DB06401,drugbank_id,db06401,bazedoxifene,yes
+DB06402,drugbank_id,db06402,telavancin,yes
+DB06403,drugbank_id,db06403,ambrisentan,yes
+DB06404,drugbank_id,db06404,human c1-esterase inhibitor,yes
+DB06410,drugbank_id,db06410,doxercalciferol,yes
+DB06412,drugbank_id,db06412,oxymetholone,yes
+DB06413,drugbank_id,db06413,armodafinil,yes
+DB06414,drugbank_id,db06414,etravirine,yes
+DB06415,drugbank_id,db06415,calfactant,no
+DB06441,drugbank_id,db06441,cangrelor,yes
+DB06480,drugbank_id,db06480,prucalopride,yes
+DB06527,drugbank_id,db06527,tramiprosate,no
+DB06589,drugbank_id,db06589,pazopanib,yes
+DB06590,drugbank_id,db06590,ceftaroline fosamil,yes
+DB06594,drugbank_id,db06594,agomelatine,no
+DB06603,drugbank_id,db06603,panobinostat,yes
+DB06605,drugbank_id,db06605,apixaban,yes
+DB06616,drugbank_id,db06616,bosutinib,yes
+DB06626,drugbank_id,db06626,axitinib,yes
+DB06636,drugbank_id,db06636,isavuconazonium,yes
+DB06637,drugbank_id,db06637,dalfampridine,yes
+DB06643,drugbank_id,db06643,denosumab,yes
+DB06655,drugbank_id,db06655,liraglutide,yes
+DB06659,drugbank_id,db06659,rostaporfin,no
+DB06663,drugbank_id,db06663,pasireotide,yes
+DB06674,drugbank_id,db06674,golimumab,yes
+DB06681,drugbank_id,db06681,belatacept,yes
+DB06684,drugbank_id,db06684,vilazodone,yes
+DB06688,drugbank_id,db06688,sipuleucel-t,yes
+DB06690,drugbank_id,db06690,nitrous oxide,yes
+DB06692,drugbank_id,db06692,aprotinin,yes
+DB06695,drugbank_id,db06695,dabigatran etexilate,no
+DB06696,drugbank_id,db06696,arbekacin,no
+DB06697,drugbank_id,db06697,artemether,yes
+DB06698,drugbank_id,db06698,betahistine,no
+DB06699,drugbank_id,db06699,degarelix,yes
+DB06700,drugbank_id,db06700,desvenlafaxine,yes
+DB06701,drugbank_id,db06701,dexmethylphenidate,yes
+DB06702,drugbank_id,db06702,fesoterodine,yes
+DB06704,drugbank_id,db06704,iobenguane,yes
+DB06706,drugbank_id,db06706,isometheptene,yes
+DB06707,drugbank_id,db06707,levonordefrin,yes
+DB06708,drugbank_id,db06708,lumefantrine,yes
+DB06709,drugbank_id,db06709,methacholine,yes
+DB06710,drugbank_id,db06710,methyltestosterone,yes
+DB06711,drugbank_id,db06711,naphazoline,yes
+DB06714,drugbank_id,db06714,propylhexedrine,yes
+DB06715,drugbank_id,db06715,potassium iodide,yes
+DB06717,drugbank_id,db06717,fosaprepitant,yes
+DB06719,drugbank_id,db06719,buserelin,no
+DB06723,drugbank_id,db06723,aluminum hydroxide,yes
+DB06724,drugbank_id,db06724,calcium carbonate,yes
+DB06729,drugbank_id,db06729,sulfaphenazole,no
+DB06730,drugbank_id,db06730,gestodene,no
+DB06754,drugbank_id,db06754,danaparoid,yes
+DB06761,drugbank_id,db06761,beractant,no
+DB06764,drugbank_id,db06764,tetryzoline,yes
+DB06767,drugbank_id,db06767,ammonium chloride,yes
+DB06769,drugbank_id,db06769,bendamustine,yes
+DB06772,drugbank_id,db06772,cabazitaxel,yes
+DB06777,drugbank_id,db06777,chenodeoxycholic acid,yes
+DB06779,drugbank_id,db06779,dalteparin,yes
+DB06781,drugbank_id,db06781,difluprednate,yes
+DB06782,drugbank_id,db06782,dimercaprol,yes
+DB06785,drugbank_id,db06785,ganirelix,yes
+DB06786,drugbank_id,db06786,halcinonide,yes
+DB06788,drugbank_id,db06788,histrelin,yes
+DB06789,drugbank_id,db06789,hydroxyprogesterone caproate,no
+DB06790,drugbank_id,db06790,,no
+DB06791,drugbank_id,db06791,lanreotide,yes
+DB06792,drugbank_id,db06792,lanthanum carbonate,yes
+DB06795,drugbank_id,db06795,mafenide,no
+DB06799,drugbank_id,db06799,methenamine,yes
+DB06800,drugbank_id,db06800,methylnaltrexone,yes
+DB06802,drugbank_id,db06802,nepafenac,yes
+DB06808,drugbank_id,db06808,piperacetazine,no
+DB06813,drugbank_id,db06813,pralatrexate,yes
+DB06817,drugbank_id,db06817,raltegravir,yes
+DB06819,drugbank_id,db06819,phenylbutyric acid,yes
+DB06820,drugbank_id,db06820,sulconazole,no
+DB06822,drugbank_id,db06822,tinzaparin,yes
+DB06824,drugbank_id,db06824,triethylenetetramine,yes
+DB06825,drugbank_id,db06825,triptorelin,yes
+DB06826,drugbank_id,db06826,unoprostone,no
+DB07615,drugbank_id,db07615,tranilast,no
+DB08439,drugbank_id,db08439,parecoxib,no
+DB08794,drugbank_id,db08794,ethyl biscoumacetate,no
+DB08795,drugbank_id,db08795,azidocillin,no
+DB08811,drugbank_id,db08811,tofisopam,no
+DB08813,drugbank_id,db08813,nadroparin,no
+DB08815,drugbank_id,db08815,lurasidone,yes
+DB08816,drugbank_id,db08816,ticagrelor,yes
+DB08819,drugbank_id,db08819,tafluprost,no
+DB08820,drugbank_id,db08820,ivacaftor,yes
+DB08822,drugbank_id,db08822,azilsartan medoxomil,yes
+DB08824,drugbank_id,db08824,ioflupane i-123,yes
+DB08826,drugbank_id,db08826,deferiprone,yes
+DB08827,drugbank_id,db08827,lomitapide,yes
+DB08860,drugbank_id,db08860,pitavastatin,yes
+DB08864,drugbank_id,db08864,rilpivirine,yes
+DB08865,drugbank_id,db08865,crizotinib,yes
+DB08867,drugbank_id,db08867,ulipristal,yes
+DB08868,drugbank_id,db08868,fingolimod,yes
+DB08869,drugbank_id,db08869,tesamorelin,yes
+DB08870,drugbank_id,db08870,brentuximab vedotin,yes
+DB08871,drugbank_id,db08871,eribulin,yes
+DB08872,drugbank_id,db08872,gabapentin enacarbil,no
+DB08873,drugbank_id,db08873,boceprevir,yes
+DB08874,drugbank_id,db08874,fidaxomicin,yes
+DB08875,drugbank_id,db08875,cabozantinib,yes
+DB08877,drugbank_id,db08877,ruxolitinib,yes
+DB08879,drugbank_id,db08879,belimumab,yes
+DB08880,drugbank_id,db08880,teriflunomide,yes
+DB08881,drugbank_id,db08881,vemurafenib,yes
+DB08882,drugbank_id,db08882,linagliptin,yes
+DB08883,drugbank_id,db08883,perampanel,yes
+DB08886,drugbank_id,db08886,asparaginase erwinia chrysanthemi,yes
+DB08887,drugbank_id,db08887,icosapent ethyl,no
+DB08889,drugbank_id,db08889,carfilzomib,yes
+DB08893,drugbank_id,db08893,mirabegron,no
+DB08895,drugbank_id,db08895,tofacitinib,yes
+DB08896,drugbank_id,db08896,regorafenib,yes
+DB08897,drugbank_id,db08897,aclidinium,yes
+DB08898,drugbank_id,db08898,glucarpidase,yes
+DB08899,drugbank_id,db08899,enzalutamide,yes
+DB08900,drugbank_id,db08900,teduglutide,yes
+DB08901,drugbank_id,db08901,ponatinib,yes
+DB08902,drugbank_id,db08902,raxibacumab,no
+DB08903,drugbank_id,db08903,bedaquiline,yes
+DB08904,drugbank_id,db08904,certolizumab pegol,yes
+DB08905,drugbank_id,db08905,formestane,no
+DB08906,drugbank_id,db08906,fluticasone furoate,no
+DB08907,drugbank_id,db08907,canagliflozin,yes
+DB08909,drugbank_id,db08909,glycerol phenylbutyrate,yes
+DB08910,drugbank_id,db08910,pomalidomide,yes
+DB08911,drugbank_id,db08911,trametinib,yes
+DB08912,drugbank_id,db08912,dabrafenib,yes
+DB08914,drugbank_id,db08914,,no
+DB08916,drugbank_id,db08916,afatinib,yes
+DB08917,drugbank_id,db08917,ferric carboxymaltose,yes
+DB08918,drugbank_id,db08918,levomilnacipran,yes
+DB08930,drugbank_id,db08930,dolutegravir,yes
+DB08931,drugbank_id,db08931,riociguat,yes
+DB08932,drugbank_id,db08932,macitentan,yes
+DB08933,drugbank_id,db08933,luliconazole,no
+DB08934,drugbank_id,db08934,sofosbuvir,yes
+DB08935,drugbank_id,db08935,obinutuzumab,yes
+DB08941,drugbank_id,db08941,isoxsuprine,yes
+DB08947,drugbank_id,db08947,iopamidol,yes
+DB08976,drugbank_id,db08976,floctafenine,no
+DB08992,drugbank_id,db08992,eperisone,no
+DB09009,drugbank_id,db09009,articaine,yes
+DB09020,drugbank_id,db09020,bisacodyl,yes
+DB09026,drugbank_id,db09026,aliskiren,yes
+DB09027,drugbank_id,db09027,ledipasvir,yes
+DB09029,drugbank_id,db09029,secukinumab,yes
+DB09030,drugbank_id,db09030,vorapaxar,yes
+DB09033,drugbank_id,db09033,vedolizumab,yes
+DB09034,drugbank_id,db09034,suvorexant,yes
+DB09035,drugbank_id,db09035,nivolumab,yes
+DB09036,drugbank_id,db09036,siltuximab,yes
+DB09038,drugbank_id,db09038,empagliflozin,yes
+DB09039,drugbank_id,db09039,eliglustat,yes
+DB09042,drugbank_id,db09042,tedizolid phosphate,no
+DB09043,drugbank_id,db09043,albiglutide,yes
+DB09045,drugbank_id,db09045,dulaglutide,yes
+DB09046,drugbank_id,db09046,metreleptin,yes
+DB09048,drugbank_id,db09048,netupitant,yes
+DB09049,drugbank_id,db09049,naloxegol,yes
+DB09050,drugbank_id,db09050,ceftolozane,yes
+DB09052,drugbank_id,db09052,blinatumomab,yes
+DB09053,drugbank_id,db09053,ibrutinib,yes
+DB09054,drugbank_id,db09054,idelalisib,yes
+DB09055,drugbank_id,db09055,acipimox,no
+DB09056,drugbank_id,db09056,amorolfine,no
+DB09057,drugbank_id,db09057,anthrax immune globulin human,no
+DB09058,drugbank_id,db09058,,no
+DB09059,drugbank_id,db09059,atosiban,no
+DB09060,drugbank_id,db09060,avibactam,no
+DB09061,drugbank_id,db09061,cannabidiol,yes
+DB09063,drugbank_id,db09063,ceritinib,yes
+DB09064,drugbank_id,db09064,ciprofibrate,no
+DB09065,drugbank_id,db09065,cobicistat,yes
+DB09066,drugbank_id,db09066,corifollitropin alfa,no
+DB09067,drugbank_id,db09067,corticorelin ovine triflutate,no
+DB09068,drugbank_id,db09068,vortioxetine,yes
+DB09069,drugbank_id,db09069,trimetazidine,no
+DB09070,drugbank_id,db09070,tibolone,no
+DB09071,drugbank_id,db09071,tasimelteon,yes
+DB09072,drugbank_id,db09072,sodium oxybate,yes
+DB09073,drugbank_id,db09073,palbociclib,yes
+DB09074,drugbank_id,db09074,olaparib,yes
+DB09075,drugbank_id,db09075,edoxaban,yes
+DB09076,drugbank_id,db09076,umeclidinium,yes
+DB09077,drugbank_id,db09077,dinutuximab,yes
+DB09078,drugbank_id,db09078,lenvatinib,yes
+DB09079,drugbank_id,db09079,nintedanib,yes
+DB09080,drugbank_id,db09080,olodaterol,yes
+DB09082,drugbank_id,db09082,vilanterol,yes
+DB09083,drugbank_id,db09083,ivabradine,yes
+DB09085,drugbank_id,db09085,tetracaine,yes
+DB09096,drugbank_id,db09096,benzoyl peroxide,yes
+DB09097,drugbank_id,db09097,quinagolide,no
+DB09099,drugbank_id,db09099,somatostatin,no
+DB09100,drugbank_id,db09100,thyroid porcine,yes
+DB09101,drugbank_id,db09101,elvitegravir,yes
+DB09102,drugbank_id,db09102,daclatasvir,yes
+DB09104,drugbank_id,db09104,magnesium hydroxide,yes
+DB09107,drugbank_id,db09107,methoxy polyethylene glycol-epoetin beta,no
+DB09112,drugbank_id,db09112,nitrous acid,yes
+DB09113,drugbank_id,db09113,poractant alfa,no
+DB09117,drugbank_id,db09117,paraldehyde,yes
+DB09118,drugbank_id,db09118,stiripentol,yes
+DB09119,drugbank_id,db09119,eslicarbazepine acetate,no
+DB09122,drugbank_id,db09122,peginterferon beta-1a,yes
+DB09123,drugbank_id,db09123,dienogest,yes
+DB09125,drugbank_id,db09125,potassium citrate,yes
+DB09128,drugbank_id,db09128,brexpiprazole,yes
+DB09130,drugbank_id,db09130,copper,no
+DB09131,drugbank_id,db09131,cupric chloride,no
+DB09134,drugbank_id,db09134,ioversol,yes
+DB09135,drugbank_id,db09135,ioxilan,yes
+DB09143,drugbank_id,db09143,sonidegib,yes
+DB09146,drugbank_id,db09146,iron sucrose,yes
+DB09147,drugbank_id,db09147,ferric pyrophosphate,no
+DB09153,drugbank_id,db09153,sodium chloride,yes
+DB09156,drugbank_id,db09156,iopromide,yes
+DB09162,drugbank_id,db09162,,no
+DB09166,drugbank_id,db09166,etizolam,no
+DB09167,drugbank_id,db09167,dosulepin,no
+DB09183,drugbank_id,db09183,dasabuvir,yes
+DB09208,drugbank_id,db09208,pegloticase,yes
+DB09209,drugbank_id,db09209,pholcodine,no
+DB09210,drugbank_id,db09210,piracetam,no
+DB09211,drugbank_id,db09211,limaprost,no
+DB09214,drugbank_id,db09214,dexketoprofen,no
+DB09220,drugbank_id,db09220,nicorandil,no
+DB09221,drugbank_id,db09221,polaprezinc,no
+DB09222,drugbank_id,db09222,fibrinogen human,yes
+DB09227,drugbank_id,db09227,barnidipine,no
+DB09235,drugbank_id,db09235,efonidipine,no
+DB09236,drugbank_id,db09236,lacidipine,no
+DB09241,drugbank_id,db09241,methylene blue,yes
+DB09242,drugbank_id,db09242,moxonidine,no
+DB09255,drugbank_id,db09255,dextran,yes
+DB09256,drugbank_id,db09256,tegafur,no
+DB09257,drugbank_id,db09257,gimeracil,no
+DB09262,drugbank_id,db09262,imidafenacin,no
+DB09265,drugbank_id,db09265,lixisenatide,yes
+DB09266,drugbank_id,db09266,technetium tc-99m tilmanocept,no
+DB09267,drugbank_id,db09267,strontium ranelate,no
+DB09268,drugbank_id,db09268,picosulfuric acid,yes
+DB09269,drugbank_id,db09269,phenylacetic acid,no
+DB09270,drugbank_id,db09270,ubidecarenone,no
+DB09271,drugbank_id,db09271,cimetropium,no
+DB09272,drugbank_id,db09272,eluxadoline,yes
+DB09273,drugbank_id,db09273,doxofylline,no
+DB09274,drugbank_id,db09274,artesunate,yes
+DB09275,drugbank_id,db09275,bismuth subcitrate potassium,yes
+DB09276,drugbank_id,db09276,sodium aurothiomalate,yes
+DB09277,drugbank_id,db09277,choline c 11,no
+DB09278,drugbank_id,db09278,activated charcoal,yes
+DB09279,drugbank_id,db09279,fimasartan,no
+DB09280,drugbank_id,db09280,lumacaftor,yes
+DB09281,drugbank_id,db09281,magnesium trisilicate,no
+DB09282,drugbank_id,db09282,molsidomine,no
+DB09285,drugbank_id,db09285,morniflumate,no
+DB09286,drugbank_id,db09286,pipamperone,no
+DB09287,drugbank_id,db09287,polyethylene glycol,yes
+DB09288,drugbank_id,db09288,propacetamol,no
+DB09289,drugbank_id,db09289,tianeptine,no
+DB09290,drugbank_id,db09290,ramosetron,no
+DB09291,drugbank_id,db09291,rolapitant,yes
+DB09292,drugbank_id,db09292,sacubitril,yes
+DB09293,drugbank_id,db09293,iodide i-131,yes
+DB09294,drugbank_id,db09294,,no
+DB09295,drugbank_id,db09295,talniflumate,no
+DB09300,drugbank_id,db09300,butylscopolamine,no
+DB09301,drugbank_id,db09301,chondroitin sulfate,yes
+DB09302,drugbank_id,db09302,alirocumab,no
+DB09303,drugbank_id,db09303,evolocumab,no
+DB09310,drugbank_id,db09310,catridecacog,no
+DB09320,drugbank_id,db09320,procaine benzylpenicillin,no
+DB09322,drugbank_id,db09322,zinc sulfate,yes
+DB09323,drugbank_id,db09323,,no
+DB09330,drugbank_id,db09330,osimertinib,yes
+DB09391,drugbank_id,db09391,,no
+DB09401,drugbank_id,db09401,isosorbide,yes
+DB09407,drugbank_id,db09407,magnesium chloride,yes
+DB09477,drugbank_id,db09477,enalaprilat,no
+DB09517,drugbank_id,db09517,sodium ferric gluconate complex,yes
+DB09539,drugbank_id,db09539,omega-3-acid ethyl esters,no
+DB09545,drugbank_id,db09545,,no
+DB09547,drugbank_id,db09547,,no
+DB09555,drugbank_id,db09555,dexchlorpheniramine maleate,no
+DB09560,drugbank_id,db09560,,no
+DB09564,drugbank_id,db09564,insulin degludec,yes
+DB09570,drugbank_id,db09570,ixazomib,yes
+DB10283,drugbank_id,db10283,rabies virus inactivated antigen a,no
+DB10532,drugbank_id,db10532,garlic,yes
+DB10631,drugbank_id,db10631,cranberry,yes
+DB10675,drugbank_id,db10675,licorice,yes
+DB10829,drugbank_id,db10829,basil,no
+DB11057,drugbank_id,db11057,mineral oil,yes
+DB11080,drugbank_id,db11080,silver nitrate,yes
+DB11093,drugbank_id,db11093,calcium citrate,yes
+DB11095,drugbank_id,db11095,desirudin,yes
+DB11110,drugbank_id,db11110,magnesium citrate,yes
+DB11122,drugbank_id,db11122,,no
+DB11124,drugbank_id,db11124,racepinephrine,yes
+DB11126,drugbank_id,db11126,calcium gluconate,yes
+DB11133,drugbank_id,db11133,omega-3 fatty acids,yes
+DB11135,drugbank_id,db11135,selenium,yes
+DB11156,drugbank_id,db11156,pyrantel,yes
+DB11181,drugbank_id,db11181,homatropine,yes
+DB11222,drugbank_id,db11222,benzoin resin,no
+DB11248,drugbank_id,db11248,zinc gluconate,yes
+DB11249,drugbank_id,db11249,,no
+DB11256,drugbank_id,db11256,levomefolic acid,yes
+DB11315,drugbank_id,db11315,methscopolamine,yes
+DB11354,drugbank_id,db11354,,no
