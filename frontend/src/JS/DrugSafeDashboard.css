@@ -1,0 +1,103 @@
+.dashboard-container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 760px;
+    margin: 0;
+    text-align: left;
+}
+
+.dashboard-container.embedded {
+    max-width: 100%;
+}
+
+.dashboard-controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.dashboard-controls select,
+.dashboard-controls input {
+    border: 1px solid #d8e0ed;
+    border-radius: 10px;
+    padding: 9px 10px;
+    font-size: 0.9rem;
+    width: 100%;
+}
+
+.drug-input {
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.scan-button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.scan-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.scan-button.secondary {
+    margin-left: 8px;
+    background-color: #1e3a8a;
+}
+
+.alert-box {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.critical {
+    background-color: #ffebee;
+    border-left: 5px solid #d32f2f;
+    color: #c62828;
+}
+
+.warning {
+    background-color: #fff3e0;
+    border-left: 5px solid #ef6c00;
+    color: #e65100;
+}
+
+.ok {
+    background-color: #ecfdf3;
+    border-left: 5px solid #15803d;
+    color: #166534;
+}
+
+.profile {
+    background-color: #eff6ff;
+    border-left: 5px solid #1d4ed8;
+    color: #1e3a8a;
+}
+
+.error-text {
+    margin-top: 10px;
+    color: #a61b1b;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .drug-input {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    .scan-button {
+        width: 100%;
+        margin-left: 0;
+    }
+}
