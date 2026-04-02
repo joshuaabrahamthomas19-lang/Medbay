@@ -1,0 +1,40 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local/env files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Generated model experiment artifacts (keep canonical files)
+chchminer_pair_model_bfs.pth
+chchminer_pair_model_dfs.pth
+chchminer_pair_model_tuned*.pth
+chchminer_pair_model_*seed*.pth
+chchminer_name_bridge_tuned_seed*.csv
+medbay_cache_embeddings_bfs.pt
+medbay_cache_embeddings_dfs.pt
+medbay_cache_embeddings_tuned*.pt
+medbay_cache_embeddings_*seed*.pt
+
+# Generated visualization outputs
+molecule_interactions_top*.html
+molecule_interactions_top*.png
+
+# Frontend generated outputs
+frontend/node_modules/
+frontend/build/
+dist-desktop/
+frontend/dist-desktop/
+frontend/android/.gradle/
+frontend/android/app/build/
+frontend/android/local.properties
+
+# Large local raw datasets
+data/raw/full database.xml
+data/raw/drugbank_all_full_database.xml.zip
