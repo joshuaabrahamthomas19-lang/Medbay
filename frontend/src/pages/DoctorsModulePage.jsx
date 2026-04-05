@@ -7,6 +7,13 @@ import generatedDrugSafetyData from '../data/drugSafetyGenerated.json';
 import { runConsultationNlp } from '../utils/consultationNlp';
 import { fetchModelMedicines, scanDrugInteractions } from '../services/ehrApi';
 
+const COMMON_MEDICINE_ALIASES = {
+  lipitor: ['atorvastatin'],
+  aspirin: ['acetylsalicylic acid'],
+  ecosprin: ['acetylsalicylic acid'],
+  asa: ['acetylsalicylic acid']
+};
+
 const DoctorsModulePage = () => {
   const {
     state,
@@ -63,6 +70,9 @@ const DoctorsModulePage = () => {
       return fallbackMessage;
     }
     const lowered = message.toLowerCase();
+    if (lowered.startsWith('unable to reach backend at') || lowered.includes('/ml/medicines')) {
+      return fallbackMessage;
+    }
     if (lowered === 'failed to fetch' || lowered.includes('networkerror') || lowered.includes('network request failed')) {
       return `${fallbackMessage} Check network connectivity, API URL, and CORS settings.`;
     }
@@ -107,20 +117,78 @@ const DoctorsModulePage = () => {
     []
   );
 
-  const isKnownMedicine = useCallback(
-    (value) => medicineByKey.has(normalizeDrugKey(value)),
-    [medicineByKey, normalizeDrugKey]
-  );
+  const medicineHeadTokenMap = useMemo(() => {
+    const firstTokenToCandidate = new Map();
 
-  const coerceToKnownMedicine = useCallback(
+    medicineByKey.forEach((canonical, key) => {
+      const token = key.split(' ')[0];
+      if (!token) {
+        return;
+      }
+      if (!firstTokenToCandidate.has(token)) {
+        firstTokenToCandidate.set(token, canonical);
+        return;
+      }
+      if (firstTokenToCandidate.get(token) !== canonical) {
+        firstTokenToCandidate.set(token, null);
+      }
+    });
+
+    const uniqueHeadTokens = new Map();
+    firstTokenToCandidate.forEach((canonical, token) => {
+      if (canonical) {
+        uniqueHeadTokens.set(token, canonical);
+      }
+    });
+
+    return uniqueHeadTokens;
+  }, [medicineByKey]);
+
+  const resolveKnownMedicine = useCallback(
     (value) => {
       const normalized = normalizeDrugKey(value);
       if (!normalized) {
         return '';
       }
-      return medicineByKey.get(normalized) || String(value || '').trim();
+
+      const direct = medicineByKey.get(normalized);
+      if (direct) {
+        return direct;
+      }
+
+      const firstToken = normalized.split(' ')[0] || '';
+      const aliasCandidates = [
+        ...(COMMON_MEDICINE_ALIASES[normalized] || []),
+        ...(COMMON_MEDICINE_ALIASES[firstToken] || [])
+      ];
+      for (const alias of aliasCandidates) {
+        const mapped = medicineByKey.get(normalizeDrugKey(alias));
+        if (mapped) {
+          return mapped;
+        }
+      }
+
+      const headToken = normalized.split(' ')[0];
+      if (headToken) {
+        const headMatch = medicineHeadTokenMap.get(headToken);
+        if (headMatch) {
+          return headMatch;
+        }
+      }
+
+      return '';
     },
-    [medicineByKey, normalizeDrugKey]
+    [medicineByKey, medicineHeadTokenMap, normalizeDrugKey]
+  );
+
+  const isKnownMedicine = useCallback(
+    (value) => Boolean(resolveKnownMedicine(value)),
+    [resolveKnownMedicine]
+  );
+
+  const coerceToKnownMedicine = useCallback(
+    (value) => resolveKnownMedicine(value) || String(value || '').trim(),
+    [resolveKnownMedicine]
   );
 
   const unknownPrescriptionDrugs = useMemo(() => {
@@ -668,7 +736,8 @@ const DoctorsModulePage = () => {
   };
 
   const updatePrescriptionItem = (id, key, value) => {
-    setPrescriptionItems((prev) => prev.map((item) => (item.id === id ? { ...item, [key]: value } : item)));
+    const nextValue = key === 'drug' ? coerceToKnownMedicine(value) : value;
+    setPrescriptionItems((prev) => prev.map((item) => (item.id === id ? { ...item, [key]: nextValue } : item)));
   };
 
   const removePrescriptionItem = (id) => {
@@ -740,7 +809,8 @@ const DoctorsModulePage = () => {
   }, [getDailyFrequency, perDoseToMg]);
 
   const formatDrugForAnalysis = useCallback((item) => {
-    const name = String(item.drug || '').trim();
+    const canonicalName = coerceToKnownMedicine(item.drug);
+    const name = String(canonicalName || item.drug || '').trim();
     if (!name) {
       return '';
     }
@@ -749,7 +819,7 @@ const DoctorsModulePage = () => {
       return name;
     }
     return `${name} ${dailyDoseMg}mg`;
-  }, [getDailyDoseMg]);
+  }, [coerceToKnownMedicine, getDailyDoseMg]);
 
   const getRiskAssessment = useCallback((interactionResult) => {
     const levels = (interactionResult?.interactions || []).map((item) => String(item.level || '').toLowerCase());
@@ -768,7 +838,10 @@ const DoctorsModulePage = () => {
 
   const modelPreview = useMemo(() => {
     const cleaned = prescriptionItems
-      .map((item) => ({ ...item, drug: item.drug.trim() }))
+      .map((item) => {
+        const resolvedDrug = coerceToKnownMedicine(item.drug);
+        return { ...item, drug: String(resolvedDrug || item.drug || '').trim() };
+      })
       .filter((item) => item.drug && isKnownMedicine(item.drug));
 
     if (!cleaned.length) {
@@ -782,7 +855,7 @@ const DoctorsModulePage = () => {
       ...result,
       ...assessment
     };
-  }, [prescriptionItems, analyzePrescription, formatDrugForAnalysis, isKnownMedicine, getRiskAssessment]);
+  }, [prescriptionItems, analyzePrescription, coerceToKnownMedicine, formatDrugForAnalysis, isKnownMedicine, getRiskAssessment]);
 
   const safetyPreview = useMemo(() => {
     if (backendPreview) {
@@ -910,7 +983,10 @@ const DoctorsModulePage = () => {
 
   useEffect(() => {
     const cleaned = prescriptionItems
-      .map((item) => ({ ...item, drug: item.drug.trim() }))
+      .map((item) => {
+        const resolvedDrug = coerceToKnownMedicine(item.drug);
+        return { ...item, drug: String(resolvedDrug || item.drug || '').trim() };
+      })
       .filter((item) => item.drug);
 
     if (!cleaned.length) {
@@ -923,16 +999,24 @@ const DoctorsModulePage = () => {
     const unknownDrugs = Array.from(new Set(cleaned
       .map((item) => item.drug)
       .filter((name) => !isKnownMedicine(name))));
-    if (unknownDrugs.length) {
+    const usingLocalCatalogFallback = Boolean(medicineCatalogError);
+
+    if (unknownDrugs.length && !usingLocalCatalogFallback) {
       setBackendPreview(null);
       setBackendPreviewError(`Unknown medicine name(s): ${unknownDrugs.join(', ')}. Select medicines from dropdown list.`);
       setIsBackendPreviewLoading(false);
       return;
     }
 
-    if (!medicineOptions.length && medicineCatalogError) {
+    if (usingLocalCatalogFallback) {
       setBackendPreview(null);
-      setBackendPreviewError('Medicine dropdown unavailable. Check backend and reload.');
+      if (unknownDrugs.length) {
+        setBackendPreviewError(
+          `Backend ML preview unavailable in local fallback mode. Unknown medicine name(s): ${unknownDrugs.join(', ')}.`
+        );
+      } else {
+        setBackendPreviewError('Backend ML preview unavailable. Using local safety model from bundled data.');
+      }
       setIsBackendPreviewLoading(false);
       return;
     }
@@ -966,7 +1050,7 @@ const DoctorsModulePage = () => {
     return () => {
       cancelled = true;
     };
-  }, [prescriptionItems, formatDrugForAnalysis, isKnownMedicine, medicineCatalogError, medicineOptions.length]);
+  }, [prescriptionItems, coerceToKnownMedicine, formatDrugForAnalysis, isKnownMedicine, medicineCatalogError]);
 
   const savePrescriptionDraft = async () => {
     setFlowError('');
@@ -977,7 +1061,10 @@ const DoctorsModulePage = () => {
     }
 
     const cleaned = prescriptionItems
-      .map((item) => ({ ...item, drug: item.drug.trim() }))
+      .map((item) => {
+        const resolvedDrug = coerceToKnownMedicine(item.drug);
+        return { ...item, drug: String(resolvedDrug || item.drug || '').trim() };
+      })
       .filter((item) => item.drug);
 
     if (!cleaned.length) {
@@ -985,7 +1072,9 @@ const DoctorsModulePage = () => {
       return;
     }
 
-    if (unknownPrescriptionDrugs.length) {
+    const usingLocalCatalogFallback = Boolean(medicineCatalogError);
+
+    if (unknownPrescriptionDrugs.length && !usingLocalCatalogFallback) {
       setFlowError(`Unknown medicine name(s): ${unknownPrescriptionDrugs.join(', ')}. Choose only from dropdown medicines.`);
       return;
     }
@@ -998,10 +1087,18 @@ const DoctorsModulePage = () => {
     const formattedDrugs = cleaned.map((item) => formatDrugForAnalysis(item));
     let interactionResult = analyzePrescription(formattedDrugs);
 
-    try {
-      const backendScan = await scanDrugInteractions(formattedDrugs);
-      interactionResult = normalizeBackendScan(backendScan);
-    } catch {
+    if (!usingLocalCatalogFallback && !unknownPrescriptionDrugs.length) {
+      try {
+        const backendScan = await scanDrugInteractions(formattedDrugs);
+        interactionResult = normalizeBackendScan(backendScan);
+      } catch {
+        interactionResult = {
+          interactions: interactionResult.interactions,
+          overdose_alerts: interactionResult.overdose_alerts,
+          model: 'local-ddinter-who'
+        };
+      }
+    } else {
       interactionResult = {
         interactions: interactionResult.interactions,
         overdose_alerts: interactionResult.overdose_alerts,
@@ -1425,7 +1522,9 @@ const DoctorsModulePage = () => {
         {medicineCatalogError ? <p className="inline-error">{medicineCatalogError}</p> : null}
         {unknownPrescriptionDrugs.length ? (
           <p className="inline-error">
-            Unknown medicine name(s): {unknownPrescriptionDrugs.join(', ')}. Please choose from the dropdown.
+            {medicineCatalogError
+              ? `Unknown medicine name(s): ${unknownPrescriptionDrugs.join(', ')}. Local safety checks will continue, but backend ML preview/reporting may stay unavailable.`
+              : `Unknown medicine name(s): ${unknownPrescriptionDrugs.join(', ')}. Please choose from the dropdown.`}
           </p>
         ) : null}
 
