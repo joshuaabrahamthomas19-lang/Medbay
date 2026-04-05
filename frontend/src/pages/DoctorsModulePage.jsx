@@ -212,6 +212,7 @@ const DoctorsModulePage = () => {
         if (cancelled) {
           return;
         }
+        const backendError = String(response?.error || '').trim();
         const medicines = Array.isArray(response?.medicines) ? response.medicines : [];
         const uniqueSorted = Array.from(new Set(medicines.map((item) => String(item || '').trim()).filter(Boolean)))
           .sort((a, b) => a.localeCompare(b));
@@ -222,7 +223,16 @@ const DoctorsModulePage = () => {
         }
 
         setMedicineOptions(localMedicineFallback);
-        setMedicineCatalogError('Backend medicine list is empty. Using local medicine catalog fallback.');
+        if (response?.offline) {
+          setMedicineCatalogError(
+            normalizeNetworkError(
+              { message: backendError },
+              'Backend medicine list unavailable. Using local medicine catalog fallback.'
+            )
+          );
+        } else {
+          setMedicineCatalogError('Backend medicine list is empty. Using local medicine catalog fallback.');
+        }
       })
       .catch((error) => {
         if (cancelled) {
@@ -1001,13 +1011,6 @@ const DoctorsModulePage = () => {
       .filter((name) => !isKnownMedicine(name))));
     const usingLocalCatalogFallback = Boolean(medicineCatalogError);
 
-    if (unknownDrugs.length && !usingLocalCatalogFallback) {
-      setBackendPreview(null);
-      setBackendPreviewError(`Unknown medicine name(s): ${unknownDrugs.join(', ')}. Select medicines from dropdown list.`);
-      setIsBackendPreviewLoading(false);
-      return;
-    }
-
     if (usingLocalCatalogFallback) {
       setBackendPreview(null);
       if (unknownDrugs.length) {
@@ -1074,11 +1077,6 @@ const DoctorsModulePage = () => {
 
     const usingLocalCatalogFallback = Boolean(medicineCatalogError);
 
-    if (unknownPrescriptionDrugs.length && !usingLocalCatalogFallback) {
-      setFlowError(`Unknown medicine name(s): ${unknownPrescriptionDrugs.join(', ')}. Choose only from dropdown medicines.`);
-      return;
-    }
-
     if (prescriptionDelivery.mode === 'Room Delivery' && !prescriptionDelivery.roomBed) {
       setFlowError('Select room bed for room delivery.');
       return;
@@ -1087,7 +1085,7 @@ const DoctorsModulePage = () => {
     const formattedDrugs = cleaned.map((item) => formatDrugForAnalysis(item));
     let interactionResult = analyzePrescription(formattedDrugs);
 
-    if (!usingLocalCatalogFallback && !unknownPrescriptionDrugs.length) {
+    if (!usingLocalCatalogFallback) {
       try {
         const backendScan = await scanDrugInteractions(formattedDrugs);
         interactionResult = normalizeBackendScan(backendScan);
@@ -1521,10 +1519,8 @@ const DoctorsModulePage = () => {
         {isMedicineCatalogLoading ? <p className="inline-note">Loading model medicine dropdown...</p> : null}
         {medicineCatalogError ? <p className="inline-error">{medicineCatalogError}</p> : null}
         {unknownPrescriptionDrugs.length ? (
-          <p className="inline-error">
-            {medicineCatalogError
-              ? `Unknown medicine name(s): ${unknownPrescriptionDrugs.join(', ')}. Local safety checks will continue, but backend ML preview/reporting may stay unavailable.`
-              : `Unknown medicine name(s): ${unknownPrescriptionDrugs.join(', ')}. Please choose from the dropdown.`}
+          <p className="inline-note">
+            Unknown medicine name(s): {unknownPrescriptionDrugs.join(', ')}. Local safety checks will continue, and names are normalized when possible.
           </p>
         ) : null}
 
@@ -1540,9 +1536,11 @@ const DoctorsModulePage = () => {
                   ...prescriptionItems
                     .filter((item) => item.drug?.trim())
                     .map((item) => {
+                      const resolvedDrug = coerceToKnownMedicine(item.drug);
+                      const displayDrug = String(resolvedDrug || item.drug || '').trim();
                       const daily = getDailyDoseMg(item);
                       const unitText = item.dosageValue ? `${item.dosageValue}${item.dosageUnit || 'mg'}` : 'no dose';
-                      return `- ${item.drug}: ${unitText} × ${getDailyFrequency(item)} = ${daily ? `${daily}mg/day` : 'non-mg/day (WHO check limited)'}`;
+                      return `- ${displayDrug}: ${unitText} × ${getDailyFrequency(item)} = ${daily ? `${daily}mg/day` : 'non-mg/day (WHO check limited)'}`;
                     }),
                   ...(safetyPreview.overdose_alerts || []).map((item) => `- Dose Alert: ${item.drug} (${item.current} > ${item.limit})`),
                   ...(safetyPreview.unknown_drugs || []).map((item) => `- Unknown in model vocab: ${item.input || item.canonical || 'Unnamed drug'}`)

@@ -127,5 +127,18 @@ export async function scanDrugInteractions(drugs) {
 }
 
 export async function fetchModelMedicines() {
-  return fetchJson('/ml/medicines');
+  try {
+    const response = await fetchJson('/ml/medicines');
+    return {
+      ...response,
+      offline: false,
+      error: ''
+    };
+  } catch (error) {
+    return {
+      medicines: [],
+      offline: true,
+      error: String(error?.message || '')
+    };
+  }
 }
